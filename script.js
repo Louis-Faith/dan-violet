@@ -72,7 +72,7 @@ const musicRepeat = document.getElementById("musicRepeat");
 const musicTrackName = document.getElementById("musicTrackName");
 const musicTrackStatus = document.getElementById("musicTrackStatus");
 const weddingPlaylist = [
-  { title: "Original Wedding Instrumental", src: "audio/original-wedding-instrumental.wav" },
+  { title: "Eli Njuchi — Cross", src: "audio/eli-njuchi-cross.mp3" },
   { title: "Running Mate — Onesimus", src: "audio/song-2.mp3" },
   { title: "Heaven Baby — Ayra Starr", src: "audio/song-3.mp3" }
 ];
@@ -107,7 +107,7 @@ async function playWeddingTrack(index) {
   } catch (error) {
     weddingMusic.pause();
     musicTrackStatus.textContent = weddingTrackIndex === 0
-      ? "Could not play this track — please try again"
+      ? "Could not play Cross — please try again"
       : "Add " + track.src.split("/").pop() + " to the audio folder";
     updateMusicPlayer();
   }
@@ -151,7 +151,7 @@ weddingMusic.addEventListener("ended", () => {
 
 weddingMusic.addEventListener("error", () => {
   musicTrackStatus.textContent = weddingTrackIndex === 0
-    ? "Unable to load the instrumental"
+    ? "Unable to load Cross"
     : "Add " + weddingPlaylist[weddingTrackIndex].src.split("/").pop() + " to the audio folder";
   updateMusicPlayer();
 });

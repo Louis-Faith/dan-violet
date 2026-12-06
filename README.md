@@ -51,7 +51,7 @@ Upload the complete contents of this folder to a separate repository or hosting 
 ## Guest music player
 - A floating music player is available while guests browse the invitation.
 - It includes Play/Pause, Next, and a Repeat Playlist toggle.
-- Track 1: `Original Wedding Instrumental` (`audio/original-wedding-instrumental.wav`).
+- Track 1: `Eli Njuchi — Cross` (`audio/eli-njuchi-cross.mp3`).
 - Track 2: `Running Mate — Onesimus` (`audio/song-2.mp3`).
 - Track 3: `Heaven Baby — Ayra Starr` (`audio/song-3.mp3`).
 - Controls: Play/Pause, Next, and Repeat Playlist. When Repeat Playlist is on, the playlist starts again after Track 3.
