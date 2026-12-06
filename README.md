@@ -18,22 +18,17 @@ A luxury American editorial-style wedding invitation site for Saturday, 30 Janua
 - Shared guestbook wishes
 - Guest photo uploads and public shared gallery
 - Private photo manager for organisers
-- Dedicated livestream room for family in the USA
 - Configurable RSVP contacts with WhatsApp and phone-call buttons
 - Mobile responsive layout
 
 ## Important: complete these settings before launch
 1. Create a NEW Supabase project for Dan & Violet. Do not reuse another couple's Supabase project.
-2. Edit `supabase-config.js`: set `url`, `anonKey`, `organiserEmail`, the two RSVP contact names and international phone numbers, and (when available) the livestream URLs.
+2. Edit `supabase-config.js`: set `url`, `anonKey`, `organiserEmail`, the two RSVP contact names and international phone numbers.
 3. In `supabase-setup.sql` and `PHOTO-ADMIN-DELETE-POLICY.sql`, replace `organiser@example.com` with the exact organiser email used in `supabase-config.js`, then run the SQL in Supabase SQL Editor.
 4. Create the organiser's Supabase Auth user using that same email. Keep the password private.
 5. Configure Resend and deploy the email function as described in `RSVP_SETUP.md`.
 6. Review the supplied Dan & Violet photographs and replace/add approved images if the couple provides more.
 7. Confirm the exact venue map pins/URLs for Chimwala CCAP and Golden Peacock before publishing directions.
-8. Add a YouTube Live or Vimeo livestream URL before the event. Use an embed URL in `livestreamEmbedUrl` and a watch-page URL in `livestreamWatchUrl`.
-
-## Livestream for family in the USA
-The livestream area is already included. When ready, create a YouTube Live stream (Unlisted or Public as the family prefers), then paste its embed URL into `livestreamEmbedUrl` and the watch URL into `livestreamWatchUrl`. For example, use the format `https://www.youtube.com/embed/VIDEO_ID` for the embed. Test playback on a phone and laptop before sharing the invitation. If the event is private, share the unlisted watch link only with invited guests; unlisted links can still be forwarded.
 
 ## Deploy
 Upload the complete contents of this folder to a separate repository or hosting project. Keep the folder structure. The site is static and can be hosted on any static hosting provider. The backend features require the Supabase and Resend setup above.

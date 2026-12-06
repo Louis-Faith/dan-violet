@@ -219,15 +219,6 @@ updateMusicPlayer();
       grid.append(card);
     });
   }
-  const embed = cfg.livestreamEmbedUrl || "";
-  const watch = cfg.livestreamWatchUrl || "";
-  const frame = document.getElementById("liveStreamFrame");
-  const placeholder = document.getElementById("streamPlaceholder");
-  const button = document.getElementById("liveWatchButton");
-  const status = document.getElementById("liveStatus");
-  const safeEmbed = /^https:\/\/(www\.)?(youtube\.com\/embed\/|youtube-nocookie\.com\/embed\/|player\.vimeo\.com\/video\/)/i.test(embed);
-  if (safeEmbed && frame) { frame.src = embed; frame.hidden = false; if (placeholder) placeholder.hidden = true; if (status) status.textContent = "LIVESTREAM PLAYER READY"; }
-  if (watch && /^https:\/\//i.test(watch) && button) { button.href = watch; button.hidden = false; if (status) status.textContent = "LIVESTREAM ACCESS AVAILABLE"; }
 })();
 
 // RSVP submission and private organiser dashboard access.
@@ -722,6 +713,22 @@ function launchCelebration() {
 }
 document.getElementById("celebrateButton").addEventListener("click", launchCelebration);
 
+
+
+// Landing-page cinematic photo slideshow; decorative monograms and sparkles stay layered above it.
+(() => {
+  const heroSlides = Array.from(document.querySelectorAll(".hero-photo-mat .hero-bg-slide"));
+  if (heroSlides.length < 2) return;
+  let activeHeroSlide = heroSlides.findIndex(slide => slide.classList.contains("is-active"));
+  if (activeHeroSlide < 0) activeHeroSlide = 0;
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reducedMotion) return;
+  window.setInterval(() => {
+    heroSlides[activeHeroSlide].classList.remove("is-active");
+    activeHeroSlide = (activeHeroSlide + 1) % heroSlides.length;
+    heroSlides[activeHeroSlide].classList.add("is-active");
+  }, 2500);
+})();
 
 // Countdown background photo slideshow — independent of the gallery slideshow.
 (() => {
