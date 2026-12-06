@@ -1,0 +1,9 @@
+THE THREE-SONG WEDDING PLAYLIST
+
+The player includes these tracks:
+1. Original Wedding Instrumental — original-wedding-instrumental.wav
+2. Running Mate — Onesimus — song-2.mp3
+3. Heaven Baby — Ayra Starr — song-3.mp3
+
+The player has Play/Pause, Next, and Repeat Playlist controls.
+Playback starts after a guest presses Play.
