@@ -1863,3 +1863,75 @@ footer p, .admin-entry { color: #E8D9BF; }
     display: none;
   }
 }
+
+/* Compact mobile soundtrack card: reduce the playlist panel itself. */
+@media (max-width: 700px) {
+  #musicPlayer.music-player {
+    width: min(232px, calc(100vw - 24px));
+    max-width: min(232px, calc(100vw - 24px));
+    right: 10px;
+    left: auto;
+    bottom: max(10px, env(safe-area-inset-bottom, 0px));
+    padding: 8px 9px;
+    border-radius: 8px;
+    box-shadow: 0 5px 18px #0002;
+  }
+  #musicPlayer .music-player-top {
+    gap: 8px;
+  }
+  #musicPlayer .music-note {
+    width: 27px;
+    height: 27px;
+    flex: 0 0 27px;
+    font-size: 16px;
+  }
+  #musicPlayer .music-eyebrow {
+    font-size: 6px;
+    letter-spacing: .09em;
+  }
+  #musicPlayer .music-track-copy strong {
+    font-size: 10px;
+  }
+  #musicPlayer .music-track-copy small {
+    font-size: 8px;
+  }
+  #musicPlayer .music-player-controls {
+    grid-template-columns: 29px 29px minmax(0, 1fr);
+    gap: 5px;
+    margin-top: 7px;
+  }
+  #musicPlayer .music-control {
+    min-width: 0;
+    height: 27px;
+    font-size: 11px;
+  }
+  #musicPlayer .music-repeat {
+    padding-inline: 5px;
+    font-size: 11px;
+  }
+  #musicPlayer .music-repeat span {
+    font-size: 6px;
+    letter-spacing: .025em;
+  }
+}
+@media (max-width: 360px) {
+  #musicPlayer.music-player {
+    width: min(210px, calc(100vw - 20px));
+    max-width: min(210px, calc(100vw - 20px));
+    right: 8px;
+    padding: 7px 8px;
+  }
+  #musicPlayer .music-player-controls {
+    grid-template-columns: 27px 27px 27px;
+    gap: 5px;
+  }
+  #musicPlayer .music-control,
+  #musicPlayer .music-repeat {
+    width: 27px;
+    height: 26px;
+    padding: 0;
+  }
+  #musicPlayer .music-repeat span {
+    display: none;
+  }
+}
