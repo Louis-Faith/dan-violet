@@ -2101,3 +2101,22 @@ footer .fastnet-credit a:hover,footer .fastnet-credit a:focus-visible{color:#fff
     pointer-events: none !important;
   }
 }
+
+
+/* Dan + Violet shared-gallery reactions */
+.shared-gallery .guest-photo-card{position:relative;overflow:visible}
+.photo-reaction-wrap{position:relative;display:flex;justify-content:center;padding:9px 2px 3px;min-height:48px}
+.photo-like-button{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:8px 13px;border:1px solid #d8c49e;background:#fbf8f1;color:#46392d;font-family:var(--mono);font-size:8px;letter-spacing:.07em;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+.photo-like-button:hover:not(:disabled){background:#f0e5d2;transform:translateY(-2px)}
+.photo-like-button:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+.photo-like-button:disabled{cursor:default;opacity:1}
+.photo-like-icon{font-family:Arial,sans-serif;font-size:15px;line-height:1;color:#9c7664;transition:transform .2s,color .2s}
+.photo-like-button.is-liked{background:#f6e9e4;border-color:#d7a99a;color:#704438}
+.photo-like-button.is-liked .photo-like-icon{color:#b85e59}
+.photo-like-button.just-liked .photo-like-icon{animation:photo-heart-pop .55s ease}
+.photo-like-count{display:inline-grid;place-items:center;min-width:17px;height:17px;padding:0 4px;border-radius:20px;background:#e9dfcf;color:#46392d;font-size:9px;font-weight:700}
+.floating-photo-heart{position:absolute;left:50%;bottom:23px;z-index:4;pointer-events:none;color:#b85e59;font-family:Arial,sans-serif;font-size:20px;animation:photo-heart-float 1.35s ease-out forwards;animation-delay:var(--heart-delay,0ms)}
+@keyframes photo-heart-pop{0%{transform:scale(1)}35%{transform:scale(1.55)}70%{transform:scale(.88)}100%{transform:scale(1)}}
+@keyframes photo-heart-float{0%{opacity:0;transform:translate(-50%,0) scale(.55)}15%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--heart-drift,0px)),-82px) scale(1.35)}}
+@media(prefers-reduced-motion:reduce){.photo-like-button,.photo-like-icon{transition:none}.photo-like-button.just-liked .photo-like-icon,.floating-photo-heart{animation:none}.floating-photo-heart{display:none}}
+@media(max-width:600px){.photo-like-button{min-height:40px;padding:9px 12px;font-size:7px;gap:7px}.photo-reaction-wrap{padding-top:7px}}

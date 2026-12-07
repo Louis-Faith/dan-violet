@@ -524,11 +524,96 @@ async function optimizeGuestPhoto(file) {
   }
 }
 
-function makePhotoCard(url, name, index = 0) {
+// Photo reactions: one persistent like per browser/device for each shared photo.
+const PHOTO_LIKER_KEY = "dan-violet-photo-liker-v1";
+let photoLikerId = "";
+try {
+  photoLikerId = localStorage.getItem(PHOTO_LIKER_KEY) || "";
+  if (!photoLikerId) {
+    photoLikerId = window.crypto?.randomUUID ? window.crypto.randomUUID() : `guest-${Date.now()}-${Math.random().toString(36).slice(2)}`;
+    localStorage.setItem(PHOTO_LIKER_KEY, photoLikerId);
+  }
+} catch (error) {
+  photoLikerId = `guest-${Date.now()}-${Math.random().toString(36).slice(2)}`;
+}
+let photoLikeCounts = new Map();
+let likedPhotoPaths = new Set();
+let photoLikesEnabled = false;
+
+async function refreshPhotoLikes() {
+  const client = getSupabaseClient();
+  if (!client) return false;
+  const { data, error } = await client.from("photo_likes").select("photo_path, visitor_id");
+  if (error) {
+    photoLikesEnabled = false;
+    console.warn("Photo likes are not ready. Run PHOTO-LIKES-SETUP.sql in Supabase.", error);
+    return false;
+  }
+  photoLikesEnabled = true;
+  photoLikeCounts = new Map();
+  likedPhotoPaths = new Set();
+  (data || []).forEach(like => {
+    photoLikeCounts.set(like.photo_path, (photoLikeCounts.get(like.photo_path) || 0) + 1);
+    if (like.visitor_id === photoLikerId) likedPhotoPaths.add(like.photo_path);
+  });
+  document.querySelectorAll(".photo-like-button").forEach(button => {
+    const path = button.dataset.photoPath;
+    const count = photoLikeCounts.get(path) || 0;
+    const liked = likedPhotoPaths.has(path);
+    button.disabled = !photoLikesEnabled || liked;
+    button.classList.toggle("is-liked", liked);
+    button.setAttribute("aria-pressed", String(liked));
+    button.querySelector(".photo-like-count").textContent = count;
+    button.querySelector(".photo-like-label").textContent = liked ? "YOU LIKED THIS" : "SEND SOME LOVE";
+  });
+  return true;
+}
+
+function floatPhotoHearts(button) {
+  const layer = button.closest(".photo-reaction-wrap");
+  if (!layer) return;
+  for (let i = 0; i < 3; i++) {
+    const heart = document.createElement("span");
+    heart.className = "floating-photo-heart";
+    heart.textContent = i === 1 ? "♥" : "♡";
+    heart.style.setProperty("--heart-drift", `${(i - 1) * 25 + (Math.random() * 12 - 6)}px`);
+    heart.style.setProperty("--heart-delay", `${i * 75}ms`);
+    layer.appendChild(heart);
+    window.setTimeout(() => heart.remove(), 1500);
+  }
+}
+
+async function likeWeddingPhoto(path, button) {
+  if (!photoLikesEnabled || likedPhotoPaths.has(path) || button.disabled) return;
+  button.disabled = true;
+  const client = getSupabaseClient();
+  const { error } = await client.from("photo_likes").insert({ photo_path: path, visitor_id: photoLikerId });
+  if (error) {
+    // A duplicate insert means this browser has already liked the photo on another tab.
+    if (error.code === "23505") {
+      likedPhotoPaths.add(path);
+      await refreshPhotoLikes();
+    } else {
+      button.disabled = false;
+      setGalleryStatus("Your like could not be saved just now. Please try again.", "warning");
+      console.warn("Could not save photo like:", error);
+    }
+    return;
+  }
+  likedPhotoPaths.add(path);
+  photoLikeCounts.set(path, (photoLikeCounts.get(path) || 0) + 1);
+  button.classList.add("is-liked", "just-liked");
+  button.setAttribute("aria-pressed", "true");
+  button.querySelector(".photo-like-count").textContent = photoLikeCounts.get(path);
+  button.querySelector(".photo-like-label").textContent = "YOU LIKED THIS";
+  floatPhotoHearts(button);
+  window.setTimeout(() => button.classList.remove("just-liked"), 700);
+}
+
+function makePhotoCard(url, name, path, index = 0) {
   const figure = document.createElement("figure");
   figure.className = "guest-photo-card photo-reveal";
   figure.style.setProperty("--photo-index", index % 12);
-  // Restart the entrance animation whenever a gallery card is rendered.
   figure.style.animation = "none";
   void figure.offsetWidth;
   figure.style.animation = "";
@@ -544,7 +629,30 @@ function makePhotoCard(url, name, index = 0) {
   img.decoding = "async";
   caption.textContent = name || "A wedding memory";
   link.appendChild(img);
-  figure.append(link, caption);
+
+  const reactionWrap = document.createElement("div");
+  reactionWrap.className = "photo-reaction-wrap";
+  const like = document.createElement("button");
+  like.type = "button";
+  like.className = "photo-like-button";
+  like.dataset.photoPath = path;
+  like.disabled = !photoLikesEnabled || likedPhotoPaths.has(path);
+  like.setAttribute("aria-label", "Like this wedding photo");
+  like.setAttribute("aria-pressed", String(likedPhotoPaths.has(path)));
+  const heart = document.createElement("span");
+  heart.className = "photo-like-icon";
+  heart.setAttribute("aria-hidden", "true");
+  heart.textContent = "♥";
+  const label = document.createElement("span");
+  label.className = "photo-like-label";
+  label.textContent = likedPhotoPaths.has(path) ? "YOU LIKED THIS" : "SEND SOME LOVE";
+  const count = document.createElement("span");
+  count.className = "photo-like-count";
+  count.textContent = photoLikeCounts.get(path) || 0;
+  like.append(heart, label, count);
+  like.addEventListener("click", () => likeWeddingPhoto(path, like));
+  reactionWrap.appendChild(like);
+  figure.append(link, caption, reactionWrap);
   return figure;
 }
 
@@ -572,6 +680,7 @@ async function loadSharedWeddingPhotos() {
     return;
   }
   sharedGallery.replaceChildren();
+  await refreshPhotoLikes();
   const photos = (data || []).filter(item => item.name && !item.name.startsWith("."));
   if (!photos.length) {
     const message = document.createElement("p");
@@ -581,7 +690,7 @@ async function loadSharedWeddingPhotos() {
   } else {
     photos.forEach((item, index) => {
       const { data: publicData } = client.storage.from(galleryBucket).getPublicUrl(`uploads/${item.name}`);
-      sharedGallery.appendChild(makePhotoCard(publicData.publicUrl, item.name, index));
+      sharedGallery.appendChild(makePhotoCard(publicData.publicUrl, item.name, `uploads/${item.name}`, index));
     });
   }
   setGalleryStatus(`${photos.length} shared ${photos.length === 1 ? "photo" : "photos"} in the wedding gallery. New uploads appear here automatically.`, "success");
@@ -696,6 +805,10 @@ uploadPhotosButton.addEventListener("click", async () => {
 
 loadSharedWeddingPhotos();
 window.setInterval(loadSharedWeddingPhotos, 60000);
+// Keep like totals fresh for guests browsing at the same time.
+window.setInterval(() => {
+  if (document.visibilityState === "visible") refreshPhotoLikes();
+}, 20000);
 
 // Small, short-lived champagne confetti celebration.
 function launchCelebration() {

@@ -56,3 +56,12 @@ Upload the complete contents of this folder to a separate repository or hosting 
 - Track 3: `Heaven Baby — Ayra Starr` (`audio/song-3.mp3`).
 - Controls: Play/Pause, Next, and Repeat Playlist. When Repeat Playlist is on, the playlist starts again after Track 3.
 - Playback begins only after a guest presses Play, in line with browser autoplay restrictions.
+
+
+## Live photo likes and floating hearts
+- Run `PHOTO-LIKES-SETUP.sql` in the SQL Editor of the same Dan & Violet Supabase project.
+- Each shared photo displays a live like count and a **Send Some Love** button.
+- A guest can like each photo once per browser/device. The browser remembers its anonymous reaction ID so refreshes do not add duplicate likes.
+- When a like is saved, three small hearts float above the button. Counts refresh automatically about every 20 seconds while the page is visible, so guests see other visitors' reactions without reloading.
+- Likes are stored separately from the photo files. Removing a photo from Storage does not automatically remove its old reaction rows; old rows are harmless because uploaded photo filenames are unique.
+- This is a lightweight public reaction feature, not identity-verified voting: clearing browser storage or using another device creates a new anonymous guest identity.
