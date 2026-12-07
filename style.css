@@ -2081,3 +2081,23 @@ img, video, iframe, canvas, svg {
     max-width: 100% !important;
   }
 }
+
+
+/* Fastnet WhatsApp footer credit */
+footer .fastnet-credit{margin-top:16px;color:#E8D9BF;font-size:10px;letter-spacing:.08em}
+footer .fastnet-credit a{color:#D2B77F;text-decoration:none;font-weight:800;transition:color .2s ease}
+footer .fastnet-credit a:hover,footer .fastnet-credit a:focus-visible{color:#fff;text-decoration:underline}
+
+/* On mobile, get the floating music controls out of the way when the footer is reached.
+   Audio playback is untouched; only the visual player is tucked away. */
+@media (max-width: 768px) {
+  #musicPlayer {
+    transition: transform .28s ease, opacity .28s ease, visibility .28s ease;
+  }
+  #musicPlayer.footer-in-view {
+    transform: translateY(calc(100% + 24px)) !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+}
