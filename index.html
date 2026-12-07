@@ -8,10 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body class="has-cinematic-opening"><div class="romance-atmosphere" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>·</span><span>✦</span><span>✧</span><span>·</span><span>✦</span><span>✧</span><span>·</span><span>✦</span><span>✧</span></div>
-<div class="invitation-opening" id="invitationOpening" role="dialog" aria-modal="true" aria-label="Open wedding invitation">
- <div class="opening-frame"><span class="opening-overline">A WEDDING INVITATION</span><div class="opening-monogram">D<span>+</span>V</div><p class="opening-present">TOGETHER WITH THEIR FAMILIES</p><h2>Dan <em>&amp;</em> Violet</h2><span class="opening-date">30 · 01 · 2027 &nbsp; / &nbsp; LILONGWE</span><button type="button" class="opening-enter" id="openingEnter">OPEN YOUR INVITATION <span>↗</span></button><span class="opening-whisper">A little celebration, made with love</span></div>
-</div>
+<body><div class="romance-atmosphere" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>·</span><span>✦</span><span>✧</span><span>·</span><span>✦</span><span>✧</span><span>·</span><span>✦</span><span>✧</span></div>
 
 <section class="music-player" id="musicPlayer" aria-label="Wedding music player">
  <div class="music-player-top"><span class="music-note" aria-hidden="true">♫</span><div class="music-track-copy"><span class="music-eyebrow">Dan &amp; Violet Sound Tracks</span><strong id="musicTrackName">Eli Njuchi — Cross</strong><small id="musicTrackStatus" aria-live="polite">Ready to play</small></div></div>
@@ -116,13 +113,6 @@
 </script>
 <script>
 (()=> {
- const gate=document.getElementById('invitationOpening');
- const enter=document.getElementById('openingEnter');
- if(enter&&gate){
-   const open=()=>{gate.classList.add('is-opening');document.body.classList.remove('has-cinematic-opening');window.setTimeout(()=>{gate.remove();document.querySelector('.hero-cta')?.focus({preventScroll:true})},850)};
-   enter.addEventListener('click',open);
-   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&gate.isConnected)open()});
- }
  const revealTargets=document.querySelectorAll('.story-section,.photo-feature,.couple-films-section,.countdown-inner,.day-heading,.event-card,.programme-editorial,.rsvp-intro,.rsvp-form,.rsvp-contacts-section,.memories-section,.upload-section,.closing');
  if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
    revealTargets.forEach(el=>el.classList.add('romance-reveal'));
