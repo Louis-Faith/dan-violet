@@ -65,3 +65,9 @@ Upload the complete contents of this folder to a separate repository or hosting 
 - When a like is saved, three small hearts float above the button. Counts refresh automatically about every 20 seconds while the page is visible, so guests see other visitors' reactions without reloading.
 - Likes are stored separately from the photo files. Removing a photo from Storage does not automatically remove its old reaction rows; old rows are harmless because uploaded photo filenames are unique.
 - This is a lightweight public reaction feature, not identity-verified voting: clearing browser storage or using another device creates a new anonymous guest identity.
+
+
+## FASTNET footer enquiry CTA
+- The footer now features a branded FASTNET call-to-action inviting visitors to create their own wedding website.
+- The primary button opens WhatsApp with a pre-filled enquiry message, making it easy for interested couples to start a conversation.
+- The existing contact number already present in this project is used: +265 999 403 413.

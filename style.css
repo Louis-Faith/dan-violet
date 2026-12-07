@@ -2120,3 +2120,20 @@ footer .fastnet-credit a:hover,footer .fastnet-credit a:focus-visible{color:#fff
 @keyframes photo-heart-float{0%{opacity:0;transform:translate(-50%,0) scale(.55)}15%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--heart-drift,0px)),-82px) scale(1.35)}}
 @media(prefers-reduced-motion:reduce){.photo-like-button,.photo-like-icon{transition:none}.photo-like-button.just-liked .photo-like-icon,.floating-photo-heart{animation:none}.floating-photo-heart{display:none}}
 @media(max-width:600px){.photo-like-button{min-height:40px;padding:9px 12px;font-size:7px;gap:7px}.photo-reaction-wrap{padding-top:7px}}
+
+
+/* FASTNET footer studio call-to-action */
+.fastnet-promo{max-width:620px;margin:52px auto 0;padding:34px 22px 20px;border-top:1px solid #ffffff35;text-align:center}
+.fastnet-kicker{display:block;color:var(--acid);font-family:var(--mono);font-size:9px;letter-spacing:.19em}
+.fastnet-promise{margin:16px 0 22px!important;color:var(--paper)!important;font-family:var(--display)!important;font-size:clamp(25px,5vw,39px)!important;line-height:1.16!important;letter-spacing:-.025em!important}
+.fastnet-promise em{color:var(--acid);font-weight:500}
+.fastnet-cta{display:inline-flex;align-items:center;justify-content:center;gap:28px;min-height:50px;padding:0 22px;background:var(--acid);color:var(--ink);text-decoration:none;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.1em;transition:transform .22s ease,background .22s ease,box-shadow .22s ease;box-shadow:0 7px 22px #00000020}
+.fastnet-cta b{font-size:17px;font-weight:400;transition:transform .22s ease}
+.fastnet-cta:hover{transform:translateY(-3px);background:#f0dfb9;box-shadow:0 12px 28px #00000035}
+.fastnet-cta:hover b{transform:translate(3px,-3px)}
+.fastnet-cta:focus-visible,.fastnet-credit a:focus-visible{outline:2px solid var(--acid);outline-offset:4px}
+.fastnet-credit{margin:25px 0 0!important;color:#B7A27F!important;font-family:var(--mono)!important;font-size:8px!important;letter-spacing:.12em!important}
+.fastnet-credit a{color:var(--paper);font-weight:800;letter-spacing:.2em;text-decoration:none;border-bottom:1px solid var(--acid);padding-bottom:3px;transition:color .2s}
+.fastnet-credit a:hover{color:var(--acid)}
+@media(max-width:600px){.fastnet-promo{margin-top:38px;padding:29px 14px 14px}.fastnet-cta{width:min(100%,300px);min-height:52px;justify-content:space-between;padding:0 19px}.fastnet-promise{font-size:29px!important}}
+@media(prefers-reduced-motion:reduce){.fastnet-cta,.fastnet-cta b,.fastnet-credit a{transition:none}}
