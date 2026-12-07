@@ -444,7 +444,7 @@ guestbookForm.addEventListener("submit", async event => {
 });
 
 loadSharedGuestMessages();
-window.setInterval(loadSharedGuestMessages, 30000);
+window.setInterval(() => { if (document.visibilityState === "visible") loadSharedGuestMessages(); }, 90000);
 
 // Shared wedding photo gallery powered by Supabase Storage.
 // Guests choose photos first, review the previews, then explicitly upload them.
@@ -804,7 +804,7 @@ uploadPhotosButton.addEventListener("click", async () => {
 });
 
 loadSharedWeddingPhotos();
-window.setInterval(loadSharedWeddingPhotos, 60000);
+window.setInterval(() => { if (document.visibilityState === "visible") loadSharedWeddingPhotos(); }, 120000);
 // Keep like totals fresh for guests browsing at the same time.
 window.setInterval(() => {
   if (document.visibilityState === "visible") refreshPhotoLikes();
@@ -837,6 +837,7 @@ document.getElementById("celebrateButton").addEventListener("click", launchCeleb
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reducedMotion) return;
   window.setInterval(() => {
+    if (document.visibilityState !== "visible") return;
     heroSlides[activeHeroSlide].classList.remove("is-active");
     activeHeroSlide = (activeHeroSlide + 1) % heroSlides.length;
     heroSlides[activeHeroSlide].classList.add("is-active");
@@ -854,7 +855,7 @@ document.getElementById("celebrateButton").addEventListener("click", launchCeleb
     backgroundSlides[activeBackground].classList.add("is-active");
   };
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (!reducedMotion) window.setInterval(changeBackground, 2500);
+  if (!reducedMotion) window.setInterval(() => { if (document.visibilityState === "visible") changeBackground(); }, window.matchMedia("(max-width: 700px)").matches ? 7000 : 5000);
 })();
 
 
