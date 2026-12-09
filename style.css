@@ -3099,3 +3099,160 @@ footer a:hover {
     font-size: clamp(42px, 12vw, 58px) !important;
   }
 }
+
+
+/* CINEMATIC LANDING PHOTO FINISH — richer imagery and soft moving light */
+.hero-visual {
+  height: 565px;
+  max-width: 710px;
+}
+.hero-photo-mat {
+  box-shadow: 0 30px 75px rgba(80, 52, 19, .22), 0 0 0 1px rgba(184,149,91,.12);
+}
+.hero-photo-mat .hero-bg-slide {
+  filter: saturate(.94) sepia(.035) contrast(1.06) brightness(1.025) !important;
+  object-position: center 36%;
+  transition: opacity 1.8s ease, transform 7.5s cubic-bezier(.2,.65,.25,1);
+}
+.hero-photo-mat:after {
+  background:
+    linear-gradient(180deg, rgba(37,26,15,.02) 38%, rgba(37,26,15,.12) 72%, rgba(37,26,15,.38) 100%),
+    radial-gradient(ellipse at 50% 42%, transparent 48%, rgba(53,36,18,.16) 100%) !important;
+}
+.hero-light-orb {
+  position:absolute;
+  z-index:3;
+  display:block;
+  width:clamp(42px,7vw,88px);
+  aspect-ratio:1;
+  border-radius:50%;
+  pointer-events:none;
+  background:radial-gradient(circle, rgba(255,248,222,.92) 0%, rgba(247,213,151,.42) 24%, rgba(224,178,99,.12) 52%, transparent 72%);
+  filter:blur(2px);
+  mix-blend-mode:screen;
+  animation:hero-orb-float 8s ease-in-out infinite;
+}
+.hero-light-orb.orb-one {top:18%;left:12%;animation-delay:-1s}
+.hero-light-orb.orb-two {top:48%;right:9%;width:clamp(30px,5vw,64px);animation-delay:-4.5s}
+.hero-light-orb.orb-three {bottom:18%;left:48%;width:clamp(24px,4vw,52px);animation-delay:-6s}
+@keyframes hero-orb-float {
+  0%,100% {opacity:.18;transform:translate3d(0,0,0) scale(.82)}
+  50% {opacity:.72;transform:translate3d(8px,-18px,0) scale(1.18)}
+}
+.hero-photo-mat .floating-monogram {
+  text-shadow:0 2px 18px rgba(48,30,10,.42), 0 0 24px rgba(255,226,173,.35);
+  opacity:.56;
+}
+.hero-photo-mat .monogram-d-two,
+.hero-photo-mat .monogram-v-two {opacity:.42}
+@media (max-width:700px) {
+  .hero-layout {gap:22px;padding-top:34px}
+  .hero-visual {
+    width:100%;
+    height:clamp(470px, 128vw, 560px);
+    margin:8px 0 0;
+    padding:8px 8px 18px 0;
+  }
+  .hero-photo-mat {
+    border-radius:42% 42% 5px 5px;
+    padding:7px;
+    box-shadow:0 22px 52px rgba(80,52,19,.22);
+  }
+  .hero-photo-mat:before,
+  .hero-photo-mat:after {inset:7px;border-radius:42% 42% 2px 2px}
+  .hero-photo-mat .hero-bg-slide {
+    inset:7px;
+    width:calc(100% - 14px);
+    height:calc(100% - 14px);
+    border-radius:42% 42% 2px 2px;
+    object-position:center 34%;
+    filter:saturate(1) sepia(.025) contrast(1.07) brightness(1.035) !important;
+  }
+  .hero-image-caption {
+    left:9px;right:9px;bottom:16px;
+    padding:14px 12px;
+    font-size:8px;
+    background:linear-gradient(90deg,rgba(48,34,21,.86),rgba(48,34,21,.35));
+  }
+  .hero-photo-mat .floating-monogram {opacity:.5}
+  .hero-light-orb {width:58px}
+}
+@media (max-width:380px) {
+  .hero-visual {height:460px;width:100%}
+}
+@media (prefers-reduced-motion:reduce) {
+  .hero-light-orb {animation:none!important;opacity:.3}
+}
+
+
+/* MOBILE PHOTO VISIBILITY — show the complete photograph instead of cropping it */
+@media (max-width: 700px) {
+  .slideshow {
+    height: min(118vw, 560px);
+    min-height: 390px;
+    background: #30271f;
+  }
+  .slideshow .slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 8px 76px;
+    box-sizing: border-box;
+    background: #30271f;
+  }
+  .slideshow .slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center;
+    filter: none;
+  }
+  .slideshow .slide:after {
+    content: none !important;
+    display: none !important;
+  }
+}
+@media (max-width: 380px) {
+  .slideshow {
+    height: 390px;
+    min-height: 390px;
+  }
+}
+
+
+/* MOBILE HERO PHOTO — bring Dan & Violet forward without sacrificing text clarity */
+@media (max-width: 700px) {
+  .hero-photo-mat {
+    background: #5b5148 !important;
+    isolation: isolate;
+  }
+  .hero-photo-mat .hero-bg-slide,
+  .hero-photo-mat .hero-bg-slide.is-active {
+    opacity: 1;
+    filter: saturate(1.16) contrast(1.18) brightness(1.12) !important;
+    mix-blend-mode: normal !important;
+  }
+  .hero-photo-mat .hero-bg-slide:not(.is-active) {
+    opacity: 0 !important;
+  }
+  .hero-photo-mat:after {
+    background: linear-gradient(
+      180deg,
+      rgba(37,26,15,.00) 45%,
+      rgba(37,26,15,.07) 78%,
+      rgba(37,26,15,.18) 100%
+    ) !important;
+  }
+  .hero-photo-mat:before {
+    border-color: rgba(255,250,239,.82);
+  }
+  .hero-photo-mat .floating-monogram {
+    opacity: .24 !important;
+  }
+  .hero-photo-mat .hero-glitter {
+    opacity: .45;
+  }
+}
