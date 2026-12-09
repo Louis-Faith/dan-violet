@@ -2220,3 +2220,428 @@ body.has-cinematic-opening{overflow:hidden}
  .romance-atmosphere{display:none}
  .romance-reveal{opacity:1;transform:none}
 }
+
+
+/* =========================================================
+   DAN + VIOLET — CHAMPAGNE / IVORY / SOFT GOLD FINISH
+   A warm, refined palette with stronger text contrast.
+   ========================================================= */
+:root{
+  --ink:#403327;
+  --paper:#FFFCF5;
+  --white:#FFFEFA;
+  --acid:#C6A66B;
+  --rust:#E8D8BC;
+  --muted:#75695A;
+  --line:rgba(64,51,39,.18);
+  --shadow:0 24px 70px rgba(64,51,39,.12);
+}
+body{background:var(--paper);color:var(--ink)}
+.masthead{background:#403327;color:#FFFCF5}
+.masthead-strip,.nav-note{color:#E8D8BC}
+.brand span,.footer-monogram span{color:#D8BF8C}
+.nav-links a{color:#FFFCF5}
+.nav-links a:hover{color:#E2C48F}
+.nav-menu-toggle span{background:#FFFCF5}
+.hero h1 em,.date-number{color:#D8BF8C}
+.hero-copy .eyebrow{color:#E8D8BC}
+.hero-description{color:#F5EBDD}
+.hero-cta,.primary-button,.upload-photos-button{
+  background:#D8BF8C;color:#403327;border:1px solid #B99A62;
+}
+.hero-cta:hover,.primary-button:hover,.upload-photos-button:hover{background:#E8D8BC}
+.photo-stamp,.hero-image-caption{background:#E8D8BC;color:#403327}
+.hero-ticker{color:#E2C48F}
+.story-section,.day-section{background:#FFFCF5}
+.story-copy,.day-heading>p,.event-location{color:#75695A}
+.story-grid h2 em,.day-heading h2 em,.live-copy h2 em,
+.rsvp-intro h2 em,.contact-heading h2 em,.memory-heading h2 em,
+.upload-heading h2 em,.closing h2 em{color:#A98750}
+.section-index,.event-number,.programme-time,.map-button{color:#987747}
+.photo-feature-heading{color:#75695A;border-color:rgba(64,51,39,.2)}
+.slideshow{background:#E8D8BC}
+.countdown-section{background:#E8D8BC;color:#403327}
+.countdown-main h2 em{color:#987747}
+.countdown span{color:#75695A}
+.event-time-block strong span{color:#A98750}
+.map-button{border-color:#B99A62}
+.programme{background:#F4EBDD}
+.programme-head{color:#987747}
+.programme-time{color:#987747}
+.programme-line{background:#C6A66B}
+.livestream-section{background:#403327;color:#FFFCF5}
+.live-copy .section-index,.live-copy .eyebrow,.live-status{color:#E2C48F}
+.live-copy>p:not(.eyebrow){color:#E8D8BC}
+.livestream-frame{background:#30271E}
+.stream-placeholder{background:radial-gradient(circle at center,#5B4937,#30271E)}
+.stream-play{border-color:#D8BF8C;color:#D8BF8C}
+.stream-placeholder small{color:#E2C48F}
+.stream-placeholder p{color:#F4EBDD}
+.rsvp-section{background:#E8D8BC}
+.rsvp-intro h2{color:#403327}
+.rsvp-intro .section-index,.rsvp-intro .eyebrow,
+.rsvp-intro>p:not(.eyebrow){color:#665744}
+.rsvp-deadline{color:#403327;border-color:rgba(64,51,39,.25)}
+.rsvp-form,.guestbook-form{background:linear-gradient(145deg,#FFFEFA,#F4EBDD);color:#403327;border-color:#D8C49E}
+.rsvp-form label,.guestbook-form label{color:#75695A}
+.rsvp-form input,.rsvp-form select,.guestbook-form input,.guestbook-form textarea{
+  color:#403327;border-color:#D8C49E;background:#FFFEFA;
+}
+.rsvp-form input::placeholder,.guestbook-form input::placeholder,
+.guestbook-form textarea::placeholder{color:#9A8B78}
+.rsvp-form input:focus,.rsvp-form select:focus,
+.guestbook-form input:focus,.guestbook-form textarea:focus{
+  border-color:#A98750;box-shadow:0 0 0 3px rgba(198,166,107,.2);background:#fff;
+}
+.form-topline{color:#987747}
+.rsvp-form:before{border-color:#E0D3BE}
+.contact-section,.memory-section,.upload-section{background:#FFFCF5}
+.contact-heading h2 em,.memory-heading h2 em,.upload-heading h2 em{color:#A98750}
+.guestbook-form:after{color:rgba(169,135,80,.24)}
+.album-intro{background:linear-gradient(90deg,#F1E7D7,#FFFCF5,#F1E7D7);border-color:#D8C49E}
+.album-mark{border-color:#B99A62;color:#987747}
+.album-intro p{color:#5D4D3C}
+.album-intro p em,.album-date{color:#987747}
+.shared-gallery .guest-photo-card{background:#FFFEFA;border-color:#D8C49E}
+.upload-drop{background:#F7F0E4;border-color:#D8C49E}
+.upload-drop:hover{background:#F1E7D7}
+footer,.site-footer{background:#403327;color:#FFFCF5}
+footer a,.site-footer a{color:#E2C48F}
+footer a:hover,.site-footer a:hover{color:#FFFCF5}
+@media(max-width:700px){
+  .masthead{background:#403327}
+  .rsvp-section{background:#E8D8BC}
+}
+
+
+/* FINAL READABILITY / CONTRAST AUDIT — champagne, ivory & soft gold */
+:root{
+  --ink:#403327;
+  --paper:#FFFCF5;
+  --white:#FFFEFA;
+  --acid:#C6A66B;
+  --rust:#A98750;
+  --muted:#665744;
+  --line:rgba(64,51,39,.20);
+}
+/* Light sections: keep all supporting copy comfortably dark. */
+.story-section,.day-section,.photo-feature,.rsvp-contacts-section,
+.memories-section,.upload-section,.couple-films-section{
+  color:#403327;
+}
+.story-copy,.story-side-note,.day-heading>p,.event-location,
+.memory-heading>p,.upload-heading>p,.local-note,
+.gallery-upload-status,.empty-wall,.guest-message p,
+.rsvp-contact-note,.contact-heading>p{
+  color:#665744 !important;
+}
+.wall-heading,.shared-gallery-heading,.rsvp-deadline,
+.form-topline,.rsvp-form label,.guestbook-form label,
+.upload-drop small,.upload-drop strong,.booth-topline,
+.booth-foot,.upload-overline,.programme-head,.programme-time{
+  color:#665744 !important;
+}
+.wall-heading{border-color:rgba(64,51,39,.22)}
+.wall-heading span{color:#403327 !important}
+.shared-gallery-heading{border-color:rgba(64,51,39,.22)}
+.memory-heading h2,.upload-heading h2,.contact-heading h2,
+.story-grid h2,.day-heading h2{color:#403327 !important}
+.memory-heading h2 em,.upload-heading h2 em,
+.contact-heading h2 em,.story-grid h2 em,.day-heading h2 em{
+  color:#987747 !important;
+}
+/* The memory booth itself is dark, so its header/footer labels must be light. */
+.memory-booth{background:#30271F;color:#FFFCF5}
+.memory-booth .booth-topline,.memory-booth .booth-foot{
+  color:#E8D8BC !important;
+}
+.memory-booth .booth-topline{border-color:rgba(232,216,188,.28)}
+.memory-booth .booth-foot{color:#E8D8BC !important}
+/* Upload drop is a light panel inside the dark booth. */
+.upload-drop{background:#FFFCF5 !important;color:#403327 !important;border-color:#C6A66B !important}
+.upload-drop .upload-overline{color:#665744 !important}
+.upload-drop strong,.upload-drop strong em{color:#403327 !important}
+.upload-drop small{color:#665744 !important}
+.upload-browse{background:#D8BF8C !important;color:#30271E !important}
+/* Guestbook message cards and empty states. */
+.guestbook-wall{background-color:#F4EBDD;color:#403327}
+.guestbook-wall .guest-message,.guestbook-wall .empty-wall{
+  color:#403327 !important;
+}
+.guestbook-wall .guest-message p{color:#665744 !important}
+/* RSVP fields, placeholders and contact cards. */
+.rsvp-form,.guestbook-form{color:#403327}
+.rsvp-form input,.rsvp-form select,.rsvp-form textarea,
+.guestbook-form input,.guestbook-form textarea{
+  color:#403327 !important;background:#FFFEFA !important;
+}
+.rsvp-form input::placeholder,.rsvp-form textarea::placeholder,
+.guestbook-form input::placeholder,.guestbook-form textarea::placeholder{
+  color:#75695A !important;opacity:1 !important;
+}
+.rsvp-contact-card{background:#FFFEFA;color:#403327}
+.rsvp-contact-card h3,.rsvp-contact-number{color:#403327 !important}
+.rsvp-contact-note{color:#665744 !important}
+/* Strong, consistent button contrast. */
+.hero-cta,.primary-button,.upload-photos-button,
+.rsvp-call-button,.rsvp-whatsapp-button,.fastnet-cta{
+  background:#D8BF8C !important;color:#30271F !important;
+  border-color:#A98750 !important;
+}
+.share-button{background:#D8BF8C;color:#30271F;border-color:#A98750}
+.celebrate-button{color:#FFFCF5;border-color:#D8BF8C}
+/* Dark sections: use ivory/champagne copy rather than muted brown. */
+.masthead,.livestream-section,.closing,footer,.couple-films-section{
+  color:#FFFCF5;
+}
+.livestream-section .live-copy>p:not(.eyebrow),
+.closing-topline,.closing>p,.closing p,
+footer p,.fastnet-promise{
+  color:#F1E7D7 !important;
+}
+.livestream-section .section-index,.livestream-section .eyebrow,
+.live-status,.closing-topline,.fastnet-kicker{
+  color:#E8D8BC !important;
+}
+footer .fastnet-credit{color:#E8D8BC !important}
+footer .fastnet-credit a{color:#D8BF8C !important}
+footer .fastnet-credit a:hover{color:#FFFCF5 !important}
+/* Countdown remains cinematic over its darkened photo background. */
+.countdown-section:before{
+  background:linear-gradient(90deg,rgba(35,27,20,.82),rgba(44,34,25,.68) 52%,rgba(35,27,20,.78)),
+             linear-gradient(0deg,rgba(35,27,20,.50),rgba(35,27,20,.20)) !important;
+}
+.countdown-section .countdown-label,
+.countdown-section .countdown-cinematic-heading h2,
+.countdown-section .countdown-unit strong,
+.countdown-section .countdown-foot{
+  color:#FFFCF5 !important;
+}
+.countdown-section .countdown-cinematic-heading h2 em,
+.countdown-section .countdown-kicker,
+.countdown-section .countdown-flourish{color:#E8D8BC !important}
+.countdown-section .countdown-cinematic-heading p,
+.countdown-section .countdown-unit span{color:#F1E7D7 !important}
+@media(max-width:700px){
+  .memory-heading,.upload-heading{display:block}
+  .memory-heading>p,.upload-heading>p{color:#665744 !important}
+  .memory-booth .booth-topline,.memory-booth .booth-foot{color:#E8D8BC !important}
+}
+
+
+/* =========================================================
+   FINAL RSVP LEGIBILITY PATCH
+   All RSVP copy is dark on champagne/ivory surfaces.
+   ========================================================= */
+.rsvp-section{
+  background:#E8D8BC !important;
+  color:#403327 !important;
+}
+.rsvp-section .rsvp-intro,
+.rsvp-section .rsvp-intro *{
+  opacity:1 !important;
+  visibility:visible !important;
+  text-shadow:none;
+}
+.rsvp-section .rsvp-intro .section-index{
+  color:#66513A !important;
+}
+.rsvp-section .rsvp-intro .eyebrow{
+  color:#765D37 !important;
+}
+.rsvp-section .rsvp-intro h2,
+.rsvp-section .rsvp-intro h2 em{
+  color:#403327 !important;
+}
+.rsvp-section .rsvp-intro > p:not(.eyebrow){
+  color:#514333 !important;
+}
+.rsvp-section .rsvp-deadline{
+  color:#514333 !important;
+  border-color:#B99A62 !important;
+}
+.rsvp-section .rsvp-form{
+  background:#FFFEFA !important;
+  color:#403327 !important;
+  border:1px solid #C6A66B !important;
+}
+.rsvp-section .rsvp-form .form-topline,
+.rsvp-section .rsvp-form .form-foot{
+  color:#66513A !important;
+}
+.rsvp-section .rsvp-form label,
+.rsvp-section .rsvp-form .rsvp-consent{
+  color:#403327 !important;
+  opacity:1 !important;
+  visibility:visible !important;
+}
+.rsvp-section .rsvp-form .rsvp-consent{
+  display:flex !important;
+  align-items:flex-start !important;
+  gap:11px !important;
+  font-family:var(--sans) !important;
+  font-size:11px !important;
+  line-height:1.65 !important;
+  letter-spacing:0 !important;
+}
+.rsvp-section .rsvp-form input:not([type="checkbox"]),
+.rsvp-section .rsvp-form select{
+  background:#FFFFFF !important;
+  color:#30271F !important;
+  border:1px solid #B99A62 !important;
+  opacity:1 !important;
+}
+.rsvp-section .rsvp-form input::placeholder{
+  color:#665744 !important;
+  opacity:1 !important;
+}
+.rsvp-section .rsvp-form select option{
+  background:#FFFFFF !important;
+  color:#30271F !important;
+}
+.rsvp-section .rsvp-form .gallery-upload-status{
+  color:#514333 !important;
+  opacity:1 !important;
+}
+.rsvp-section .rsvp-form .primary-button{
+  background:#8B6335 !important;
+  color:#FFFFFF !important;
+  border:1px solid #76532D !important;
+  opacity:1 !important;
+}
+.rsvp-section .rsvp-form .primary-button:hover{
+  background:#76532D !important;
+  color:#FFFFFF !important;
+}
+@media(max-width:700px){
+  .rsvp-section{background:#E8D8BC !important}
+  .rsvp-section .rsvp-intro h2{color:#403327 !important}
+  .rsvp-section .rsvp-intro h2 em{color:#765D37 !important}
+  .rsvp-section .rsvp-form{background:#FFFEFA !important}
+  .rsvp-section .rsvp-form label{color:#403327 !important}
+}
+
+
+/* OUR STORY — visibility and contrast safeguard */
+#story {
+  color: #403327 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+#story .section-index,
+#story .story-side-note,
+#story .story-copy,
+#story .story-grid h2,
+#story .signature {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+#story .story-side-note,
+#story .story-copy {
+  color: #5F5142 !important;
+}
+#story .story-grid h2 {
+  color: #403327 !important;
+}
+#story .story-grid h2 em,
+#story .signature span {
+  color: #987747 !important;
+}
+
+
+/* COUPLE FILMS / "OUR STORY IN MOTION" — readable on the light champagne panel */
+#couple-films.couple-films-section{
+  background-color:#F2E7D5 !important;
+  color:#403327 !important;
+}
+#couple-films .section-index,
+#couple-films .films-heading .eyebrow,
+#couple-films .films-reel-top,
+#couple-films .films-reel-bottom{
+  color:#66513A !important;
+  opacity:1 !important;
+}
+#couple-films .films-heading h2{
+  color:#30271F !important;
+  opacity:1 !important;
+}
+#couple-films .films-heading h2 em{
+  color:#805D32 !important;
+  opacity:1 !important;
+}
+#couple-films .films-heading > p{
+  color:#514333 !important;
+  opacity:1 !important;
+  visibility:visible !important;
+  text-shadow:none !important;
+}
+#couple-films .films-reel-top,
+#couple-films .films-reel-bottom{
+  border-color:rgba(64,51,39,.32) !important;
+}
+#couple-films .video-empty{
+  background:#E8D9BF !important;
+  color:#403327 !important;
+  border-color:#987747 !important;
+  opacity:1 !important;
+}
+@media(max-width:700px){
+  #couple-films .films-heading > p{
+    color:#514333 !important;
+    font-size:15px !important;
+    line-height:1.9 !important;
+  }
+  #couple-films .films-heading h2 em{color:#805D32 !important}
+}
+
+/* Desktop slideshow: display each original portrait photograph in full */
+@media (min-width: 701px) {
+  .slideshow {
+    position: relative;
+    width: 100%;
+    height: min(92vh, 1000px);
+    min-height: 720px;
+    overflow: hidden;
+    display: block;
+    background: #E8D8BC;
+  }
+  .slideshow .slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 22px 90px;
+    box-sizing: border-box;
+    background: #E8D8BC;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .slideshow .slide.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .slideshow .slide img {
+    position: relative;
+    inset: auto;
+    display: block;
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center;
+    filter: none;
+  }
+  .slideshow .slide:after {
+    content: none !important;
+    display: none !important;
+  }
+  .slideshow .dots,
+  .slideshow .slide-count,
+  .slideshow .slide-arrow {
+    z-index: 5;
+  }
+}
