@@ -2645,3 +2645,457 @@ footer .fastnet-credit a:hover{color:#FFFCF5 !important}
     z-index: 5;
   }
 }
+
+
+/* BRIGHT CHAMPAGNE THEME — public wedding website */
+:root {
+  --ink: #493A2B;
+  --paper: #EAD8B5;
+  --white: #FFF9EF;
+  --acid: #B88B45;
+  --rust: #D8BD89;
+  --muted: #75634D;
+  --line: rgba(73,58,43,.20);
+}
+
+/* Warm champagne becomes the main canvas, balanced with soft ivory sections */
+body { background: var(--paper); color: var(--ink); }
+.masthead,
+.livestream-section,
+.closing,
+footer {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+}
+.masthead { border-bottom: 1px solid rgba(73,58,43,.16); }
+.masthead-strip,
+.nav { border-color: rgba(73,58,43,.20) !important; }
+.masthead-strip,
+.nav-note,
+.nav-links a,
+.nav-links a:hover,
+.brand,
+.hero-copy,
+.hero-copy .eyebrow,
+.hero-pretitle,
+.hero-description,
+.hero-date-lockup,
+.hero-date-lockup .date-detail,
+.hero-date-lockup .date-detail b,
+.hero-ticker,
+.hero-ticker b,
+.closing,
+.closing p,
+.closing-topline,
+footer,
+footer p {
+  color: var(--ink) !important;
+}
+.nav-menu-toggle span { background: var(--ink) !important; }
+.hero-layout { background: var(--paper); }
+.hero h1 { color: var(--ink); }
+.hero h1 em,
+.story-grid h2 em,
+.day-heading h2 em,
+.live-copy h2 em,
+.rsvp-intro h2 em,
+.contact-heading h2 em,
+.memory-heading h2 em,
+.upload-heading h2 em,
+.closing h2 em { color: var(--acid) !important; }
+.hero-description { color: #65533E !important; }
+.hero-date-lockup { border-color: rgba(73,58,43,.28); }
+.hero-cta,
+.primary-button,
+.share-button,
+.celebrate-button {
+  background: var(--acid) !important;
+  color: #fffaf1 !important;
+}
+.hero-ticker { border-color: rgba(73,58,43,.22); }
+.story-section,
+.day-section,
+.memories-section,
+.photo-feature { background: var(--white); }
+.countdown-section { background: #DCC394 !important; color: var(--ink); }
+.countdown-label { border-color: rgba(73,58,43,.28); color: var(--ink); }
+.countdown-main h2,
+.countdown strong { color: var(--ink); }
+.countdown span { color: #66543F; }
+.livestream-section { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.live-copy .section-index,
+.live-copy .eyebrow,
+.live-copy h2,
+.live-copy>p:not(.eyebrow),
+.live-status { color: var(--ink) !important; }
+.livestream-frame {
+  background: #E1CDA8 !important;
+  border: 1px solid rgba(73,58,43,.24);
+}
+.stream-placeholder {
+  background: radial-gradient(circle at center, #F7EBD4, #DCC394) !important;
+  color: var(--ink);
+}
+.stream-placeholder p { color: #66543F; }
+.stream-placeholder small { color: #80602E; }
+.stream-play { color: #80602E; border-color: #B88B45; }
+.rsvp-section {
+  background: #E2C99A !important;
+  color: var(--ink);
+}
+.rsvp-intro .section-index,
+.rsvp-intro .eyebrow,
+.rsvp-intro h2,
+.rsvp-intro>p:not(.eyebrow),
+.rsvp-deadline { color: var(--ink) !important; }
+.rsvp-intro h2 em { color: #8D672F !important; }
+.rsvp-deadline { border-color: rgba(73,58,43,.28); }
+.rsvp-form,
+.guestbook-form { background: var(--white); color: var(--ink); }
+.closing {
+  background: #E2C99A url("images/dan-violet-04.webp") center 43%/cover no-repeat !important;
+  background-blend-mode: soft-light;
+}
+.closing:before { background: rgba(234,216,181,.76) !important; }
+.closing-topline { border-color: rgba(73,58,43,.25); }
+footer { border-top: 1px solid rgba(73,58,43,.18); }
+.photo-stamp,
+.hero-image-caption { background: var(--acid); color: #fffaf1; }
+.section-index,
+.event-number,
+.event-main .eyebrow,
+.map-button,
+.programme-head,
+.programme-time,
+.form-topline { color: #946D35 !important; }
+.event-time-block strong span { color: #946D35; }
+.slide-count { color: #fffaf1; }
+@media (max-width: 760px) {
+  .nav-links { background: var(--white) !important; }
+  .nav-links a { color: var(--ink) !important; }
+}
+
+
+/* READABILITY PASS — strong text contrast across the bright champagne theme */
+:root {
+  --ink: #403327;
+  --muted: #62513F;
+  --acid: #9A6D2F;
+  --rust: #A47A42;
+  --line: rgba(64,51,39,.24);
+}
+body { color:#403327 !important; }
+.masthead, .hero-layout, .story-section, .day-section, .memories-section,
+.upload-section, .photo-feature, .rsvp-section, .countdown-section,
+.closing, footer, .livestream-section { color:#403327; }
+
+/* Main landing page and navigation */
+.masthead, .masthead * { text-shadow:none; }
+.masthead-strip, .nav-note, .nav-links a, .brand { color:#403327 !important; }
+.nav-links a:hover, .nav-links a:focus-visible { color:#805923 !important; }
+.hero h1, .hero-name, .hero-name-dan, .hero-name-violet,
+.hero-pretitle, .hero-description, .hero-location-note,
+.hero-date-lockup, .date-detail { color:#403327 !important; }
+.hero h1 em, .hero-name em, .date-number, .date-detail b {
+  color:#946629 !important;
+}
+.hero-copy .eyebrow, .hero-ticker, .hero-ticker b {
+  color:#805923 !important;
+}
+.hero-date-lockup { border-color:rgba(64,51,39,.32) !important; }
+.hero-cta { background:#946629 !important; color:#fffdf8 !important; }
+
+/* Headings, body copy, captions and small section labels on light surfaces */
+.story-grid h2, .day-heading h2, .contact-heading h2,
+.memory-heading h2, .upload-heading h2, .programme-title,
+.event-main h3, .event-venue, .programme-item h3,
+.signature { color:#403327 !important; }
+.story-copy, .story-side-note, .day-heading>p, .event-location,
+.programme-item p, .local-note, .memory-heading p,
+.upload-heading p, .contact-heading p, .programme-detail,
+.programme-footnote { color:#62513F !important; }
+.section-index, .eyebrow, .event-number, .event-main .eyebrow,
+.event-kicker-mark, .programme-head, .programme-time,
+.programme-overline, .programme-tag, .map-button,
+.photo-feature-heading, .wall-heading, .shared-gallery-heading,
+.form-topline, .rsvp-contact-role, .upload-overline {
+  color:#805923 !important;
+}
+.event-time-block strong, .event-time-block>span,
+.event-time-block small { color:#403327 !important; }
+.event-time-block strong span, .event-time-flourish { color:#946629 !important; }
+
+/* Countdown: dark lettering against champagne */
+.countdown-section, .countdown-section * { text-shadow:none; }
+.countdown-label, .countdown-main h2, .countdown strong,
+.countdown span, .countdown-kicker, .countdown-foot {
+  color:#403327 !important;
+}
+.countdown-main h2 em, .countdown-flourish { color:#805923 !important; }
+
+/* RSVP, guest book and upload form text */
+.rsvp-intro h2, .rsvp-intro>p:not(.eyebrow),
+.rsvp-intro .eyebrow, .rsvp-intro .section-index,
+.rsvp-deadline { color:#403327 !important; }
+.rsvp-form, .guestbook-form, .rsvp-contact-card,
+.rsvp-form label, .guestbook-form label,
+.rsvp-form input, .rsvp-form select,
+.guestbook-form input, .guestbook-form textarea {
+  color:#403327 !important;
+}
+.rsvp-form input::placeholder, .guestbook-form input::placeholder,
+.guestbook-form textarea::placeholder { color:#75634F !important; opacity:1; }
+.rsvp-form .primary-button, .rsvp-call-button, .rsvp-whatsapp-button {
+  color:#fffdf8 !important;
+}
+.upload-drop strong, .upload-drop small, .upload-browse,
+.guest-message, .shared-gallery figure, .shared-gallery figcaption {
+  color:#403327 !important;
+}
+
+/* Keep intentionally dark feature panels readable with light lettering */
+.memory-booth, .couple-films-section, .event-card-party {
+  color:#FFF9EF !important;
+}
+.memory-booth *, .couple-films-section * { 
+  color:inherit;
+}
+.memory-booth .booth-topline, .memory-booth .booth-foot,
+.couple-films-section .section-index, .films-heading .eyebrow,
+.films-heading h2, .films-heading>p {
+  color:#F2E3C7 !important;
+}
+.event-card-party .event-main h3,
+.event-card-party .event-venue,
+.event-card-party .event-time-block strong { color:#FFF9EF !important; }
+.event-card-party .event-location,
+.event-card-party .event-time-block small,
+.event-card-party .event-time-block>span { color:#EAD9BE !important; }
+
+/* Livestream and closing areas use dark text on the bright palette */
+.livestream-section, .live-copy h2, .live-copy>p:not(.eyebrow),
+.live-copy .eyebrow, .live-copy .section-index, .live-status,
+.closing, .closing h2, .closing-topline, .closing p, footer, footer p {
+  color:#403327 !important;
+}
+.live-copy h2 em, .closing h2 em { color:#946629 !important; }
+.stream-placeholder, .stream-placeholder strong,
+.stream-placeholder p, .stream-placeholder small { color:#403327 !important; }
+footer a, footer .fastnet-credit, footer .fastnet-credit a {
+  color:#805923 !important;
+}
+
+/* Small-screen navigation remains legible */
+@media (max-width:760px) {
+  .nav-links, .nav-links.is-open { background:#FFF9EF !important; }
+  .nav-links a { color:#403327 !important; }
+}
+
+
+/* SEE YOU THERE — preserve the original photograph without champagne blending */
+.closing {
+  position: relative;
+  isolation: isolate;
+  background-color: #EAD8B5 !important;
+  background-image: url("images/dan-violet-04.webp") !important;
+  background-position: center 43% !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-blend-mode: normal !important;
+  color: #FFF9EF !important;
+}
+.closing::before,
+.closing::after {
+  display: none !important;
+  content: none !important;
+  background: none !important;
+  opacity: 0 !important;
+}
+/* Keep the photo untouched; use subtle text shadow for legibility instead */
+.closing .closing-topline,
+.closing h2,
+.closing p {
+  color: #FFF9EF !important;
+  text-shadow: 0 2px 12px rgba(0,0,0,.58);
+}
+.closing h2 em { color: #F0D49D !important; }
+.closing .closing-topline {
+  border-color: rgba(255,249,239,.55) !important;
+}
+.closing .share-button,
+.closing .celebrate-button {
+  color: #3F3022 !important;
+  background: #EAD8B5 !important;
+  border-color: #EAD8B5 !important;
+  text-shadow: none !important;
+}
+
+
+/* FINAL CLOSING PHOTO TREATMENT — soft champagne-gold atmosphere */
+.closing {
+  background-color: #D6B77A !important;
+  background-image:
+    linear-gradient(112deg,
+      rgba(214,183,122,.25) 0%,
+      rgba(255,249,239,.07) 46%,
+      rgba(184,149,91,.22) 100%),
+    linear-gradient(to bottom,
+      rgba(64,51,39,.08) 0%,
+      rgba(64,51,39,.12) 48%,
+      rgba(64,51,39,.38) 100%),
+    url("images/dan-violet-04.webp") !important;
+  background-position: center, center, center 43% !important;
+  background-size: cover, cover, cover !important;
+  background-repeat: no-repeat !important;
+  background-blend-mode: normal !important;
+  position: relative;
+  isolation: isolate;
+}
+.closing::before,
+.closing::after {
+  display: none !important;
+  content: none !important;
+}
+.closing .closing-topline,
+.closing h2,
+.closing p {
+  color: #FFF9EF !important;
+  text-shadow: 0 2px 13px rgba(45,34,23,.62) !important;
+}
+.closing h2 em {
+  color: #F3D9A7 !important;
+}
+.closing .closing-topline {
+  border-color: rgba(255,249,239,.62) !important;
+}
+.closing .share-button,
+.closing .celebrate-button {
+  color: #493A2B !important;
+  background: #EAD8B5 !important;
+  border-color: #D6B77A !important;
+  box-shadow: 0 8px 24px rgba(48,36,23,.18);
+}
+.closing .share-button:hover,
+.closing .celebrate-button:hover {
+  color: #493A2B !important;
+  background: #F5E8CF !important;
+}
+
+/* FOOTER TYPOGRAPHY — replace white lettering with champagne gold */
+footer,
+footer .footer-monogram,
+footer .fastnet-promise,
+footer .fastnet-promise em,
+footer p,
+footer .admin-entry {
+  color: #D8BF8C !important;
+}
+footer .footer-monogram span {
+  color: #D8BF8C !important;
+}
+
+/* Improve readability of the slideshow caption over bright photographs */
+.slideshow .slide-count {
+  left: 30px;
+  bottom: 20px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 14px;
+  color: #FFFDF8 !important;
+  background: rgba(43, 34, 25, .88);
+  border: 1px solid rgba(232, 216, 188, .72);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  line-height: 1.3;
+  text-shadow: 0 1px 2px rgba(0,0,0,.5);
+  box-shadow: 0 3px 14px rgba(0,0,0,.2);
+}
+.slideshow .dots { bottom: 64px; }
+.slideshow .dot {
+  background: #FFFDF8;
+  border: 1px solid rgba(43, 34, 25, .7);
+  box-shadow: 0 1px 5px rgba(0,0,0,.45);
+}
+.slideshow .dot.active {
+  background: #D7B875;
+  border-color: #FFFDF8;
+}
+@media (max-width: 700px) {
+  .slideshow .slide-count { left: 16px; bottom: 16px; min-height: 32px; padding: 0 11px; font-size: 9px; }
+  .slideshow .dots { left: 16px; bottom: 58px; }
+}
+
+
+/* DAN + VIOLET FOOTER — high-contrast champagne typography */
+footer {
+  background: #EAD8B5 !important;
+  color: #49331F !important;
+}
+footer .admin-entry {
+  color: #76501F !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+footer .footer-monogram {
+  color: #76501F !important;
+  font-weight: 700 !important;
+  text-shadow: none !important;
+}
+footer .footer-monogram span {
+  color: #A87325 !important;
+}
+footer > p,
+footer .fastnet-kicker,
+footer .fastnet-credit,
+footer .fastnet-promo > p {
+  color: #594027 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+footer .fastnet-promise {
+  color: #49301B !important;
+  text-shadow: none !important;
+}
+footer .fastnet-promise em {
+  color: #754516 !important;
+  text-shadow: none !important;
+}
+footer .fastnet-cta {
+  color: #FFF9EF !important;
+  background: #76501F !important;
+  border-color: #76501F !important;
+}
+footer .fastnet-cta span,
+footer .fastnet-cta b {
+  color: #FFF9EF !important;
+}
+footer .fastnet-credit a {
+  color: #754516 !important;
+  font-weight: 800 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+footer a:hover {
+  color: #382313 !important;
+}
+@media (max-width: 760px) {
+  footer .admin-entry,
+  footer > p,
+  footer .fastnet-kicker,
+  footer .fastnet-credit {
+    font-size: 11px !important;
+    line-height: 1.7 !important;
+  }
+  footer .fastnet-promise {
+    font-size: clamp(27px, 8vw, 38px) !important;
+    line-height: 1.2 !important;
+  }
+  footer .footer-monogram {
+    font-size: clamp(42px, 12vw, 58px) !important;
+  }
+}
