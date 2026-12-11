@@ -863,11 +863,11 @@ document.getElementById("celebrateButton").addEventListener("click", launchCeleb
 (async function loadCoupleFilms(){
   const grid=document.getElementById("coupleVideoGrid"); if(!grid) return;
   const cfg=window.WEDDING_SUPABASE_CONFIG||{};
-  if(!cfg.url||cfg.url.includes("YOUR-PROJECT")||!cfg.anonKey||cfg.anonKey.includes("YOUR-SUPABASE")){grid.innerHTML='<p class="video-empty">Our little films will appear here soon.</p>';return;}
+  if(!cfg.url||cfg.url.includes("YOUR-PROJECT")||!cfg.anonKey||cfg.anonKey.includes("YOUR-SUPABASE")){return;}
   const client=window.supabase?.createClient(cfg.url,cfg.anonKey); if(!client)return;
   async function refresh(){
     const {data,error}=await client.storage.from("wedding-videos").list("videos",{limit:100,sortBy:{column:"created_at",order:"desc"}});
-    if(error){grid.innerHTML='<p class="video-empty">Our films are taking a little break. Please check back soon.</p>';return;}
+    if(error){return;}
     const items=(data||[]).filter(item=>item.name&&!item.id?.endsWith("/")); grid.replaceChildren();
     if(!items.length){const empty=document.createElement("p");empty.className="video-empty";empty.textContent="Our little films will appear here soon. Check back for a new memory.";grid.append(empty);return;}
     items.forEach((item,index)=>{const path=`videos/${item.name}`;const {data:publicData}=client.storage.from("wedding-videos").getPublicUrl(path);const card=document.createElement("article");card.className="couple-video-card";const video=document.createElement("video");video.controls=true;video.preload="metadata";video.playsInline=true;video.src=publicData.publicUrl;video.setAttribute("aria-label",`Play ${item.name}`);const caption=document.createElement("div");caption.className="couple-video-caption";const title=document.createElement("strong");title.textContent=item.name.replace(/^\d+-/,"").replace(/\.[^.]+$/,"").replace(/[-_]+/g," ")||`A little memory ${index+1}`;const tag=document.createElement("span");tag.textContent=`FILM ${String(index+1).padStart(2,"0")}`;caption.append(title,tag);card.append(video,caption);grid.append(card);});
