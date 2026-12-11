@@ -2549,3 +2549,187 @@ footer .footer-monogram span {
     text-shadow: none !important;
   }
 }
+
+
+/* COUNTDOWN + LANDING SLIDESHOW VISIBILITY REFINEMENT */
+.countdown-section {
+  color: #FFF9EF !important;
+  background: #34291F !important;
+}
+.countdown-section:before {
+  /* Let the couple's photographs show through while retaining enough contrast for white type. */
+  background:
+    linear-gradient(90deg, rgba(35,27,20,.48), rgba(44,34,25,.34) 52%, rgba(35,27,20,.48)),
+    linear-gradient(0deg, rgba(35,27,20,.36), rgba(35,27,20,.16)) !important;
+}
+.countdown-bg-slide {
+  opacity: 0;
+  filter: brightness(1.12) contrast(1.08) saturate(1.02) !important;
+}
+.countdown-bg-slide.is-active { opacity: 1; }
+.countdown-section .countdown-label,
+.countdown-section .countdown-cinematic-heading h2,
+.countdown-section .countdown-unit strong,
+.countdown-section .countdown-cinematic-heading p,
+.countdown-section .countdown-foot {
+  color: #FFF9EF !important;
+  opacity: 1 !important;
+  text-shadow: 0 2px 12px rgba(0,0,0,.48);
+}
+.countdown-section .countdown-cinematic-heading h2 em,
+.countdown-section .countdown-kicker,
+.countdown-section .countdown-flourish {
+  color: #F0D49C !important;
+  opacity: 1 !important;
+  text-shadow: 0 2px 12px rgba(0,0,0,.45);
+}
+.countdown-section .countdown-unit {
+  background: rgba(255,249,239,.16) !important;
+  border: 1px solid rgba(255,249,239,.38) !important;
+  border-left: 1px solid rgba(255,249,239,.55) !important;
+  min-height: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 12px 14px !important;
+  backdrop-filter: blur(2px);
+}
+.countdown-section .countdown-unit strong {
+  color: #FFF9EF !important;
+  font-size: clamp(44px, 6vw, 75px) !important;
+}
+.countdown-section .countdown-unit span {
+  color: #F7E7C9 !important;
+  text-shadow: 0 1px 8px rgba(0,0,0,.5);
+}
+.countdown-section .countdown-label { border-color: rgba(255,249,239,.45) !important; }
+.countdown-section .countdown-foot { color: #FFF9EF !important; }
+
+/* Landing-page portrait slideshow: bring the photographs forward, not washed out. */
+.hero-photo-mat {
+  background: #DCC8A5 !important;
+}
+.hero-photo-mat .hero-bg-slide {
+  filter: brightness(1.10) contrast(1.13) saturate(1.12) sepia(0) !important;
+}
+.hero-photo-mat:after {
+  background: linear-gradient(180deg, rgba(37,26,15,0) 48%, rgba(37,26,15,.16) 100%) !important;
+}
+.hero-photo-mat .hero-bg-slide.is-active { opacity: 1 !important; }
+.hero-image-caption {
+  background: linear-gradient(90deg, rgba(40,29,19,.72), rgba(40,29,19,.22)) !important;
+}
+
+/* Keep the improved photo visibility on narrow screens too. */
+@media (max-width: 700px) {
+  .countdown-section:before {
+    background:
+      linear-gradient(180deg, rgba(35,27,20,.42), rgba(35,27,20,.52)) !important;
+  }
+  .countdown-section .countdown-unit {
+    min-height: 112px;
+    padding: 10px 7px !important;
+    background: rgba(255,249,239,.19) !important;
+  }
+  .countdown-section .countdown-unit strong {
+    color: #FFF9EF !important;
+    font-size: clamp(38px, 10vw, 56px) !important;
+  }
+  .hero-photo-mat .hero-bg-slide {
+    filter: brightness(1.12) contrast(1.14) saturate(1.14) sepia(0) !important;
+  }
+}
+
+
+/* Mobile landing hero: give the couple's slideshow more room and keep the
+   photographs clearly visible within the portrait frame. */
+@media (max-width: 700px) {
+  .hero-visual {
+    width: 96% !important;
+    max-width: 520px;
+    height: clamp(390px, 112vw, 470px) !important;
+    margin: 10px auto 0 !important;
+    padding: 8px 9px 15px 0 !important;
+  }
+  .hero-photo-mat {
+    background: #DCC8A5 !important;
+    border-radius: 46% 46% 3px 3px !important;
+  }
+  .hero-photo-mat .hero-bg-slide {
+    object-position: center 32% !important;
+    filter: brightness(1.16) contrast(1.12) saturate(1.16) sepia(0) !important;
+    transform: scale(1.015);
+  }
+  .hero-photo-mat .hero-bg-slide.is-active {
+    opacity: 1 !important;
+    transform: scale(1) !important;
+  }
+  .hero-photo-mat:after {
+    background: linear-gradient(
+      180deg,
+      rgba(37,26,15,.015) 48%,
+      rgba(37,26,15,.10) 100%
+    ) !important;
+  }
+  .hero-image-caption {
+    left: 9px !important;
+    right: 9px !important;
+    bottom: 15px !important;
+  }
+}
+@media (max-width: 380px) {
+  .hero-visual {
+    width: 96% !important;
+    height: 390px !important;
+  }
+}
+
+
+/* CONSISTENT PREMIUM BUTTON SYSTEM — MATCH THE GET DIRECTIONS BUTTON */
+:root{--button-gold-start:#c5a36a;--button-gold-end:#a98248;--button-gold-border:#9b743d;--button-gold-text:#211a12;}
+:is(.hero-cta,.primary-button,.rsvp-call-button,.rsvp-whatsapp-button,.upload-photos-button,.share-button,.celebrate-button,.fastnet-cta){
+  display:inline-flex !important;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  min-height:48px;
+  padding:14px 20px !important;
+  border:1px solid var(--button-gold-border) !important;
+  border-radius:3px !important;
+  background:linear-gradient(135deg,var(--button-gold-start),var(--button-gold-end)) !important;
+  color:var(--button-gold-text) !important;
+  font-family:var(--mono) !important;
+  font-size:11px !important;
+  font-weight:800 !important;
+  letter-spacing:.13em !important;
+  line-height:1.25 !important;
+  text-decoration:none !important;
+  text-shadow:0 1px 0 rgba(255,255,255,.22) !important;
+  box-shadow:0 7px 18px rgba(65,46,20,.2),inset 0 1px rgba(255,255,255,.35) !important;
+  transition:transform .25s ease,box-shadow .25s ease,background .25s ease,letter-spacing .25s ease !important;
+  cursor:pointer;
+}
+:is(.hero-cta,.primary-button,.rsvp-call-button,.rsvp-whatsapp-button,.upload-photos-button,.share-button,.celebrate-button,.fastnet-cta):hover,
+:is(.hero-cta,.primary-button,.rsvp-call-button,.rsvp-whatsapp-button,.upload-photos-button,.share-button,.celebrate-button,.fastnet-cta):focus-visible{
+  background:linear-gradient(135deg,#e2c58e,#c29a5c) !important;
+  color:#17120c !important;
+  letter-spacing:.16em !important;
+  transform:translateY(-3px);
+  box-shadow:0 13px 27px rgba(65,46,20,.28),0 0 0 3px rgba(197,163,106,.2) !important;
+  outline:none;
+}
+:is(.hero-cta,.primary-button,.rsvp-call-button,.rsvp-whatsapp-button,.upload-photos-button,.share-button,.celebrate-button,.fastnet-cta):disabled,
+:is(.hero-cta,.primary-button,.rsvp-call-button,.rsvp-whatsapp-button,.upload-photos-button,.share-button,.celebrate-button,.fastnet-cta)[disabled]{
+  opacity:.55;cursor:not-allowed;transform:none;filter:saturate(.65);
+}
+@media(max-width:700px){
+  :is(.hero-cta,.primary-button,.rsvp-call-button,.rsvp-whatsapp-button,.upload-photos-button,.share-button,.celebrate-button,.fastnet-cta){
+    min-height:50px;
+    max-width:100%;
+    padding:15px 18px !important;
+    font-size:10px !important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  :is(.hero-cta,.primary-button,.rsvp-call-button,.rsvp-whatsapp-button,.upload-photos-button,.share-button,.celebrate-button,.fastnet-cta){transition:none !important;}
+}
