@@ -2221,1038 +2221,331 @@ body.has-cinematic-opening{overflow:hidden}
  .romance-reveal{opacity:1;transform:none}
 }
 
-
-/* =========================================================
-   DAN + VIOLET — CHAMPAGNE / IVORY / SOFT GOLD FINISH
-   A warm, refined palette with stronger text contrast.
-   ========================================================= */
+/* CLIENT BRIGHT THEME — warm ivory is the dominant canvas */
 :root{
-  --ink:#403327;
-  --paper:#FFFCF5;
-  --white:#FFFEFA;
-  --acid:#C6A66B;
-  --rust:#E8D8BC;
+  --paper:#FFF9EF;
+  --white:#FFFCF6;
+  --ink:#3D3328;
+  --acid:#D9C39A;
+  --rust:#E8DCC5;
   --muted:#75695A;
-  --line:rgba(64,51,39,.18);
-  --shadow:0 24px 70px rgba(64,51,39,.12);
+  --line:rgba(61,51,40,.18);
 }
-body{background:var(--paper);color:var(--ink)}
-.masthead{background:#403327;color:#FFFCF5}
-.masthead-strip,.nav-note{color:#E8D8BC}
-.brand span,.footer-monogram span{color:#D8BF8C}
-.nav-links a{color:#FFFCF5}
-.nav-links a:hover{color:#E2C48F}
-.nav-menu-toggle span{background:#FFFCF5}
-.hero h1 em,.date-number{color:#D8BF8C}
-.hero-copy .eyebrow{color:#E8D8BC}
-.hero-description{color:#F5EBDD}
-.hero-cta,.primary-button,.upload-photos-button{
-  background:#D8BF8C;color:#403327;border:1px solid #B99A62;
-}
-.hero-cta:hover,.primary-button:hover,.upload-photos-button:hover{background:#E8D8BC}
-.photo-stamp,.hero-image-caption{background:#E8D8BC;color:#403327}
-.hero-ticker{color:#E2C48F}
-.story-section,.day-section{background:#FFFCF5}
-.story-copy,.day-heading>p,.event-location{color:#75695A}
-.story-grid h2 em,.day-heading h2 em,.live-copy h2 em,
-.rsvp-intro h2 em,.contact-heading h2 em,.memory-heading h2 em,
-.upload-heading h2 em,.closing h2 em{color:#A98750}
-.section-index,.event-number,.programme-time,.map-button{color:#987747}
-.photo-feature-heading{color:#75695A;border-color:rgba(64,51,39,.2)}
-.slideshow{background:#E8D8BC}
-.countdown-section{background:#E8D8BC;color:#403327}
-.countdown-main h2 em{color:#987747}
-.countdown span{color:#75695A}
-.event-time-block strong span{color:#A98750}
-.map-button{border-color:#B99A62}
-.programme{background:#F4EBDD}
-.programme-head{color:#987747}
-.programme-time{color:#987747}
-.programme-line{background:#C6A66B}
-.livestream-section{background:#403327;color:#FFFCF5}
-.live-copy .section-index,.live-copy .eyebrow,.live-status{color:#E2C48F}
-.live-copy>p:not(.eyebrow){color:#E8D8BC}
-.livestream-frame{background:#30271E}
-.stream-placeholder{background:radial-gradient(circle at center,#5B4937,#30271E)}
-.stream-play{border-color:#D8BF8C;color:#D8BF8C}
-.stream-placeholder small{color:#E2C48F}
-.stream-placeholder p{color:#F4EBDD}
-.rsvp-section{background:#E8D8BC}
-.rsvp-intro h2{color:#403327}
-.rsvp-intro .section-index,.rsvp-intro .eyebrow,
-.rsvp-intro>p:not(.eyebrow){color:#665744}
-.rsvp-deadline{color:#403327;border-color:rgba(64,51,39,.25)}
-.rsvp-form,.guestbook-form{background:linear-gradient(145deg,#FFFEFA,#F4EBDD);color:#403327;border-color:#D8C49E}
-.rsvp-form label,.guestbook-form label{color:#75695A}
-.rsvp-form input,.rsvp-form select,.guestbook-form input,.guestbook-form textarea{
-  color:#403327;border-color:#D8C49E;background:#FFFEFA;
-}
-.rsvp-form input::placeholder,.guestbook-form input::placeholder,
-.guestbook-form textarea::placeholder{color:#9A8B78}
-.rsvp-form input:focus,.rsvp-form select:focus,
-.guestbook-form input:focus,.guestbook-form textarea:focus{
-  border-color:#A98750;box-shadow:0 0 0 3px rgba(198,166,107,.2);background:#fff;
-}
-.form-topline{color:#987747}
-.rsvp-form:before{border-color:#E0D3BE}
-.contact-section,.memory-section,.upload-section{background:#FFFCF5}
-.contact-heading h2 em,.memory-heading h2 em,.upload-heading h2 em{color:#A98750}
-.guestbook-form:after{color:rgba(169,135,80,.24)}
-.album-intro{background:linear-gradient(90deg,#F1E7D7,#FFFCF5,#F1E7D7);border-color:#D8C49E}
-.album-mark{border-color:#B99A62;color:#987747}
-.album-intro p{color:#5D4D3C}
-.album-intro p em,.album-date{color:#987747}
-.shared-gallery .guest-photo-card{background:#FFFEFA;border-color:#D8C49E}
-.upload-drop{background:#F7F0E4;border-color:#D8C49E}
-.upload-drop:hover{background:#F1E7D7}
-footer,.site-footer{background:#403327;color:#FFFCF5}
-footer a,.site-footer a{color:#E2C48F}
-footer a:hover,.site-footer a:hover{color:#FFFCF5}
+body{background:#FFF9EF;color:#3D3328}
+.masthead{background:#FFF9EF;color:#3D3328;border-bottom:1px solid #E8DCC5}
+.masthead-strip{color:#8A7657;border-color:#DCCBAA}
+.nav{border-color:#DCCBAA}
+.nav-links a{color:#3D3328}
+.nav-note{color:#8A7657}
+.nav-menu-toggle span{background:#3D3328}
+.hero{background:#FFF9EF;color:#3D3328}
+.hero-copy .eyebrow,.hero h1 em{color:#A88B5B}
+.hero-description{color:#75695A}
+.hero-date-lockup{color:#5F5141;border-color:#DCCBAA}
+.date-number{color:#A88B5B}
+.date-detail b{color:#8A7657}
+.hero-ticker{color:#8A7657;border-color:#DCCBAA}
+.hero-ticker b{color:#B69A6A}
+.story-section,.day-section,.rsvp-contacts-section,.memories-section,.upload-section{background:#FFF9EF}
+.story-grid h2 em,.day-heading h2 em,.live-copy h2 em,.rsvp-intro h2 em,.contact-heading h2 em,.memory-heading h2 em,.upload-heading h2 em,.closing h2 em{color:#A88B5B}
+.section-index{color:#A88B5B}
+.countdown-section{background:#EAD8B8;color:#3D3328}
+.countdown-main h2 em{color:#A88B5B}
+.countdown-label{border-color:#3D332844}
+.livestream-section{background:#F3E9D8;color:#3D3328}
+.live-copy .section-index,.live-copy .eyebrow,.live-status{color:#8A7657}
+.live-copy>p:not(.eyebrow){color:#75695A}
+.livestream-frame{background:#E8DCC5;border-color:#D4C09B}
+.stream-placeholder{background:radial-gradient(circle at center,#FFFDF8,#EADCC5)}
+.stream-placeholder strong{color:#3D3328}
+.stream-placeholder small,.stream-placeholder p{color:#75695A}
+.stream-play{color:#8A7657;border-color:#A88B5B}
+.rsvp-section{background:#EAD8B8;color:#3D3328}
+.rsvp-intro h2{color:#3D3328}
+.rsvp-intro .section-index,.rsvp-intro .eyebrow,.rsvp-intro>p:not(.eyebrow){color:#75695A}
+.rsvp-deadline{color:#5F5141;border-color:#BDA77F}
+.closing{background:#FFF9EF;color:#3D3328;border-top:1px solid #E8DCC5}
+.closing-topline{color:#8A7657;border-color:#DCCBAA}
+.closing h2{color:#3D3328}
+.closing>p{color:#75695A}
+.celebrate-button{color:#3D3328;border-color:#BDA77F}
+footer{background:#F3E9D8;color:#3D3328;border-top:1px solid #E4D4B8}
+footer p{color:#8A7657}
+.admin-entry{color:#8A7657}
+.invitation-gate,.invitation-opening{background:#FFF9EF;color:#3D3328}
+.gate-card,.opening-frame{background:#FFFCF6;color:#3D3328;border:1px solid #DCCBAA;box-shadow:0 24px 70px rgba(61,51,40,.12)}
+.gate-topline,.gate-bottom,.gate-kicker,.gate-date{color:#8A7657}
+.gate-card h2,.opening-frame h2{color:#3D3328}
+.gate-card h2 i,.opening-frame h2 em{color:#A88B5B}
+.gate-copy,.opening-whisper{color:#75695A}
+.music-player{background:#FFFCF6;color:#3D3328;border:1px solid #D9C39A;box-shadow:0 8px 28px rgba(61,51,40,.16)}
+.music-eyebrow{color:#8A7657}
+.music-track-copy small{color:#75695A}
+.music-control{color:#3D3328;border-color:#DCCBAA}
+.music-control:hover,.music-control.is-active,.music-play{background:#D9C39A;border-color:#D9C39A;color:#3D3328}
+.music-player .music-note{background:#D9C39A;color:#3D3328}
+.upload-drop{background:#FFFCF6}
 @media(max-width:700px){
-  .masthead{background:#403327}
-  .rsvp-section{background:#E8D8BC}
-}
-
-
-/* FINAL READABILITY / CONTRAST AUDIT — champagne, ivory & soft gold */
-:root{
-  --ink:#403327;
-  --paper:#FFFCF5;
-  --white:#FFFEFA;
-  --acid:#C6A66B;
-  --rust:#A98750;
-  --muted:#665744;
-  --line:rgba(64,51,39,.20);
-}
-/* Light sections: keep all supporting copy comfortably dark. */
-.story-section,.day-section,.photo-feature,.rsvp-contacts-section,
-.memories-section,.upload-section,.couple-films-section{
-  color:#403327;
-}
-.story-copy,.story-side-note,.day-heading>p,.event-location,
-.memory-heading>p,.upload-heading>p,.local-note,
-.gallery-upload-status,.empty-wall,.guest-message p,
-.rsvp-contact-note,.contact-heading>p{
-  color:#665744 !important;
-}
-.wall-heading,.shared-gallery-heading,.rsvp-deadline,
-.form-topline,.rsvp-form label,.guestbook-form label,
-.upload-drop small,.upload-drop strong,.booth-topline,
-.booth-foot,.upload-overline,.programme-head,.programme-time{
-  color:#665744 !important;
-}
-.wall-heading{border-color:rgba(64,51,39,.22)}
-.wall-heading span{color:#403327 !important}
-.shared-gallery-heading{border-color:rgba(64,51,39,.22)}
-.memory-heading h2,.upload-heading h2,.contact-heading h2,
-.story-grid h2,.day-heading h2{color:#403327 !important}
-.memory-heading h2 em,.upload-heading h2 em,
-.contact-heading h2 em,.story-grid h2 em,.day-heading h2 em{
-  color:#987747 !important;
-}
-/* The memory booth itself is dark, so its header/footer labels must be light. */
-.memory-booth{background:#30271F;color:#FFFCF5}
-.memory-booth .booth-topline,.memory-booth .booth-foot{
-  color:#E8D8BC !important;
-}
-.memory-booth .booth-topline{border-color:rgba(232,216,188,.28)}
-.memory-booth .booth-foot{color:#E8D8BC !important}
-/* Upload drop is a light panel inside the dark booth. */
-.upload-drop{background:#FFFCF5 !important;color:#403327 !important;border-color:#C6A66B !important}
-.upload-drop .upload-overline{color:#665744 !important}
-.upload-drop strong,.upload-drop strong em{color:#403327 !important}
-.upload-drop small{color:#665744 !important}
-.upload-browse{background:#D8BF8C !important;color:#30271E !important}
-/* Guestbook message cards and empty states. */
-.guestbook-wall{background-color:#F4EBDD;color:#403327}
-.guestbook-wall .guest-message,.guestbook-wall .empty-wall{
-  color:#403327 !important;
-}
-.guestbook-wall .guest-message p{color:#665744 !important}
-/* RSVP fields, placeholders and contact cards. */
-.rsvp-form,.guestbook-form{color:#403327}
-.rsvp-form input,.rsvp-form select,.rsvp-form textarea,
-.guestbook-form input,.guestbook-form textarea{
-  color:#403327 !important;background:#FFFEFA !important;
-}
-.rsvp-form input::placeholder,.rsvp-form textarea::placeholder,
-.guestbook-form input::placeholder,.guestbook-form textarea::placeholder{
-  color:#75695A !important;opacity:1 !important;
-}
-.rsvp-contact-card{background:#FFFEFA;color:#403327}
-.rsvp-contact-card h3,.rsvp-contact-number{color:#403327 !important}
-.rsvp-contact-note{color:#665744 !important}
-/* Strong, consistent button contrast. */
-.hero-cta,.primary-button,.upload-photos-button,
-.rsvp-call-button,.rsvp-whatsapp-button,.fastnet-cta{
-  background:#D8BF8C !important;color:#30271F !important;
-  border-color:#A98750 !important;
-}
-.share-button{background:#D8BF8C;color:#30271F;border-color:#A98750}
-.celebrate-button{color:#FFFCF5;border-color:#D8BF8C}
-/* Dark sections: use ivory/champagne copy rather than muted brown. */
-.masthead,.livestream-section,.closing,footer,.couple-films-section{
-  color:#FFFCF5;
-}
-.livestream-section .live-copy>p:not(.eyebrow),
-.closing-topline,.closing>p,.closing p,
-footer p,.fastnet-promise{
-  color:#F1E7D7 !important;
-}
-.livestream-section .section-index,.livestream-section .eyebrow,
-.live-status,.closing-topline,.fastnet-kicker{
-  color:#E8D8BC !important;
-}
-footer .fastnet-credit{color:#E8D8BC !important}
-footer .fastnet-credit a{color:#D8BF8C !important}
-footer .fastnet-credit a:hover{color:#FFFCF5 !important}
-/* Countdown remains cinematic over its darkened photo background. */
-.countdown-section:before{
-  background:linear-gradient(90deg,rgba(35,27,20,.82),rgba(44,34,25,.68) 52%,rgba(35,27,20,.78)),
-             linear-gradient(0deg,rgba(35,27,20,.50),rgba(35,27,20,.20)) !important;
-}
-.countdown-section .countdown-label,
-.countdown-section .countdown-cinematic-heading h2,
-.countdown-section .countdown-unit strong,
-.countdown-section .countdown-foot{
-  color:#FFFCF5 !important;
-}
-.countdown-section .countdown-cinematic-heading h2 em,
-.countdown-section .countdown-kicker,
-.countdown-section .countdown-flourish{color:#E8D8BC !important}
-.countdown-section .countdown-cinematic-heading p,
-.countdown-section .countdown-unit span{color:#F1E7D7 !important}
-@media(max-width:700px){
-  .memory-heading,.upload-heading{display:block}
-  .memory-heading>p,.upload-heading>p{color:#665744 !important}
-  .memory-booth .booth-topline,.memory-booth .booth-foot{color:#E8D8BC !important}
+ .nav-links{background:#FFF9EF;border-color:#DCCBAA}
+ .hero-layout{background:#FFF9EF}
 }
 
 
 /* =========================================================
-   FINAL RSVP LEGIBILITY PATCH
-   All RSVP copy is dark on champagne/ivory surfaces.
+   ACCESSIBILITY + BRIGHT IVORY THEME
+   Strong text contrast across desktop and mobile.
    ========================================================= */
-.rsvp-section{
-  background:#E8D8BC !important;
-  color:#403327 !important;
-}
-.rsvp-section .rsvp-intro,
-.rsvp-section .rsvp-intro *{
-  opacity:1 !important;
-  visibility:visible !important;
-  text-shadow:none;
-}
-.rsvp-section .rsvp-intro .section-index{
-  color:#66513A !important;
-}
-.rsvp-section .rsvp-intro .eyebrow{
-  color:#765D37 !important;
-}
-.rsvp-section .rsvp-intro h2,
-.rsvp-section .rsvp-intro h2 em{
-  color:#403327 !important;
-}
-.rsvp-section .rsvp-intro > p:not(.eyebrow){
-  color:#514333 !important;
-}
-.rsvp-section .rsvp-deadline{
-  color:#514333 !important;
-  border-color:#B99A62 !important;
-}
-.rsvp-section .rsvp-form{
-  background:#FFFEFA !important;
-  color:#403327 !important;
-  border:1px solid #C6A66B !important;
-}
-.rsvp-section .rsvp-form .form-topline,
-.rsvp-section .rsvp-form .form-foot{
-  color:#66513A !important;
-}
-.rsvp-section .rsvp-form label,
-.rsvp-section .rsvp-form .rsvp-consent{
-  color:#403327 !important;
-  opacity:1 !important;
-  visibility:visible !important;
-}
-.rsvp-section .rsvp-form .rsvp-consent{
-  display:flex !important;
-  align-items:flex-start !important;
-  gap:11px !important;
-  font-family:var(--sans) !important;
-  font-size:11px !important;
-  line-height:1.65 !important;
-  letter-spacing:0 !important;
-}
-.rsvp-section .rsvp-form input:not([type="checkbox"]),
-.rsvp-section .rsvp-form select{
-  background:#FFFFFF !important;
-  color:#30271F !important;
-  border:1px solid #B99A62 !important;
-  opacity:1 !important;
-}
-.rsvp-section .rsvp-form input::placeholder{
-  color:#665744 !important;
-  opacity:1 !important;
-}
-.rsvp-section .rsvp-form select option{
-  background:#FFFFFF !important;
-  color:#30271F !important;
-}
-.rsvp-section .rsvp-form .gallery-upload-status{
-  color:#514333 !important;
-  opacity:1 !important;
-}
-.rsvp-section .rsvp-form .primary-button{
-  background:#8B6335 !important;
-  color:#FFFFFF !important;
-  border:1px solid #76532D !important;
-  opacity:1 !important;
-}
-.rsvp-section .rsvp-form .primary-button:hover{
-  background:#76532D !important;
-  color:#FFFFFF !important;
-}
-@media(max-width:700px){
-  .rsvp-section{background:#E8D8BC !important}
-  .rsvp-section .rsvp-intro h2{color:#403327 !important}
-  .rsvp-section .rsvp-intro h2 em{color:#765D37 !important}
-  .rsvp-section .rsvp-form{background:#FFFEFA !important}
-  .rsvp-section .rsvp-form label{color:#403327 !important}
-}
-
-
-/* OUR STORY — visibility and contrast safeguard */
-#story {
-  color: #403327 !important;
-  opacity: 1 !important;
-  visibility: visible !important;
-}
-#story .section-index,
-#story .story-side-note,
-#story .story-copy,
-#story .story-grid h2,
-#story .signature {
-  opacity: 1 !important;
-  visibility: visible !important;
-}
-#story .story-side-note,
-#story .story-copy {
-  color: #5F5142 !important;
-}
-#story .story-grid h2 {
-  color: #403327 !important;
-}
-#story .story-grid h2 em,
-#story .signature span {
-  color: #987747 !important;
-}
-
-
-/* COUPLE FILMS / "OUR STORY IN MOTION" — readable on the light champagne panel */
-#couple-films.couple-films-section{
-  background-color:#F2E7D5 !important;
-  color:#403327 !important;
-}
-#couple-films .section-index,
-#couple-films .films-heading .eyebrow,
-#couple-films .films-reel-top,
-#couple-films .films-reel-bottom{
-  color:#66513A !important;
-  opacity:1 !important;
-}
-#couple-films .films-heading h2{
-  color:#30271F !important;
-  opacity:1 !important;
-}
-#couple-films .films-heading h2 em{
-  color:#805D32 !important;
-  opacity:1 !important;
-}
-#couple-films .films-heading > p{
-  color:#514333 !important;
-  opacity:1 !important;
-  visibility:visible !important;
-  text-shadow:none !important;
-}
-#couple-films .films-reel-top,
-#couple-films .films-reel-bottom{
-  border-color:rgba(64,51,39,.32) !important;
-}
-#couple-films .video-empty{
-  background:#E8D9BF !important;
-  color:#403327 !important;
-  border-color:#987747 !important;
-  opacity:1 !important;
-}
-@media(max-width:700px){
-  #couple-films .films-heading > p{
-    color:#514333 !important;
-    font-size:15px !important;
-    line-height:1.9 !important;
-  }
-  #couple-films .films-heading h2 em{color:#805D32 !important}
-}
-
-/* Desktop slideshow: display each original portrait photograph in full */
-@media (min-width: 701px) {
-  .slideshow {
-    position: relative;
-    width: 100%;
-    height: min(92vh, 1000px);
-    min-height: 720px;
-    overflow: hidden;
-    display: block;
-    background: #E8D8BC;
-  }
-  .slideshow .slide {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 22px 90px;
-    box-sizing: border-box;
-    background: #E8D8BC;
-    opacity: 0;
-    pointer-events: none;
-  }
-  .slideshow .slide.active {
-    opacity: 1;
-    pointer-events: auto;
-  }
-  .slideshow .slide img {
-    position: relative;
-    inset: auto;
-    display: block;
-    width: auto;
-    height: 100%;
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
-    object-position: center;
-    filter: none;
-  }
-  .slideshow .slide:after {
-    content: none !important;
-    display: none !important;
-  }
-  .slideshow .dots,
-  .slideshow .slide-count,
-  .slideshow .slide-arrow {
-    z-index: 5;
-  }
-}
-
-
-/* BRIGHT CHAMPAGNE THEME — public wedding website */
 :root {
-  --ink: #493A2B;
-  --paper: #EAD8B5;
-  --white: #FFF9EF;
-  --acid: #B88B45;
-  --rust: #D8BD89;
-  --muted: #75634D;
-  --line: rgba(73,58,43,.20);
+  --ink: #30271F;
+  --paper: #FFF9EF;
+  --white: #FFFFFF;
+  --acid: #E8D4AD;
+  --rust: #8A6336;
+  --muted: #625548;
+  --line: rgba(48,39,31,.22);
 }
 
-/* Warm champagne becomes the main canvas, balanced with soft ivory sections */
-body { background: var(--paper); color: var(--ink); }
-.masthead,
-.livestream-section,
-.closing,
-footer {
-  background: var(--paper) !important;
-  color: var(--ink) !important;
-}
-.masthead { border-bottom: 1px solid rgba(73,58,43,.16); }
-.masthead-strip,
-.nav { border-color: rgba(73,58,43,.20) !important; }
-.masthead-strip,
-.nav-note,
-.nav-links a,
-.nav-links a:hover,
-.brand,
-.hero-copy,
-.hero-copy .eyebrow,
-.hero-pretitle,
-.hero-description,
-.hero-date-lockup,
-.hero-date-lockup .date-detail,
-.hero-date-lockup .date-detail b,
-.hero-ticker,
-.hero-ticker b,
-.closing,
-.closing p,
-.closing-topline,
-footer,
-footer p {
-  color: var(--ink) !important;
-}
-.nav-menu-toggle span { background: var(--ink) !important; }
-.hero-layout { background: var(--paper); }
-.hero h1 { color: var(--ink); }
-.hero h1 em,
-.story-grid h2 em,
-.day-heading h2 em,
-.live-copy h2 em,
-.rsvp-intro h2 em,
-.contact-heading h2 em,
-.memory-heading h2 em,
-.upload-heading h2 em,
-.closing h2 em { color: var(--acid) !important; }
-.hero-description { color: #65533E !important; }
-.hero-date-lockup { border-color: rgba(73,58,43,.28); }
-.hero-cta,
-.primary-button,
-.share-button,
-.celebrate-button {
-  background: var(--acid) !important;
-  color: #fffaf1 !important;
-}
-.hero-ticker { border-color: rgba(73,58,43,.22); }
-.story-section,
-.day-section,
-.memories-section,
-.photo-feature { background: var(--white); }
-.countdown-section { background: #DCC394 !important; color: var(--ink); }
-.countdown-label { border-color: rgba(73,58,43,.28); color: var(--ink); }
-.countdown-main h2,
-.countdown strong { color: var(--ink); }
-.countdown span { color: #66543F; }
-.livestream-section { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.live-copy .section-index,
-.live-copy .eyebrow,
-.live-copy h2,
-.live-copy>p:not(.eyebrow),
-.live-status { color: var(--ink) !important; }
-.livestream-frame {
-  background: #E1CDA8 !important;
-  border: 1px solid rgba(73,58,43,.24);
-}
-.stream-placeholder {
-  background: radial-gradient(circle at center, #F7EBD4, #DCC394) !important;
-  color: var(--ink);
-}
-.stream-placeholder p { color: #66543F; }
-.stream-placeholder small { color: #80602E; }
-.stream-play { color: #80602E; border-color: #B88B45; }
-.rsvp-section {
-  background: #E2C99A !important;
-  color: var(--ink);
-}
-.rsvp-intro .section-index,
-.rsvp-intro .eyebrow,
-.rsvp-intro h2,
-.rsvp-intro>p:not(.eyebrow),
-.rsvp-deadline { color: var(--ink) !important; }
-.rsvp-intro h2 em { color: #8D672F !important; }
-.rsvp-deadline { border-color: rgba(73,58,43,.28); }
-.rsvp-form,
-.guestbook-form { background: var(--white); color: var(--ink); }
-.closing {
-  background: #E2C99A url("images/dan-violet-04.webp") center 43%/cover no-repeat !important;
-  background-blend-mode: soft-light;
-}
-.closing:before { background: rgba(234,216,181,.76) !important; }
-.closing-topline { border-color: rgba(73,58,43,.25); }
-footer { border-top: 1px solid rgba(73,58,43,.18); }
-.photo-stamp,
-.hero-image-caption { background: var(--acid); color: #fffaf1; }
-.section-index,
-.event-number,
-.event-main .eyebrow,
-.map-button,
-.programme-head,
-.programme-time,
-.form-topline { color: #946D35 !important; }
-.event-time-block strong span { color: #946D35; }
-.slide-count { color: #fffaf1; }
-@media (max-width: 760px) {
-  .nav-links { background: var(--white) !important; }
-  .nav-links a { color: var(--ink) !important; }
+/* Keep the overall experience light and warm */
+html, body, .story-section, .day-section, .rsvp-contacts-section,
+.memories-section, .upload-section, .programme, .guestbook-wall {
+  background-color: #FFF9EF !important;
+  color: #30271F !important;
 }
 
-
-/* READABILITY PASS — strong text contrast across the bright champagne theme */
-:root {
-  --ink: #403327;
-  --muted: #62513F;
-  --acid: #9A6D2F;
-  --rust: #A47A42;
-  --line: rgba(64,51,39,.24);
+/* Light header and navigation with dark, readable lettering */
+.masthead {
+  background: #F3E6CE !important;
+  color: #30271F !important;
 }
-body { color:#403327 !important; }
-.masthead, .hero-layout, .story-section, .day-section, .memories-section,
-.upload-section, .photo-feature, .rsvp-section, .countdown-section,
-.closing, footer, .livestream-section { color:#403327; }
-
-/* Main landing page and navigation */
-.masthead, .masthead * { text-shadow:none; }
-.masthead-strip, .nav-note, .nav-links a, .brand { color:#403327 !important; }
-.nav-links a:hover, .nav-links a:focus-visible { color:#805923 !important; }
-.hero h1, .hero-name, .hero-name-dan, .hero-name-violet,
-.hero-pretitle, .hero-description, .hero-location-note,
-.hero-date-lockup, .date-detail { color:#403327 !important; }
-.hero h1 em, .hero-name em, .date-number, .date-detail b {
-  color:#946629 !important;
+.masthead-strip, .nav, .nav-links a, .nav-note, .brand,
+.nav-menu-toggle span {
+  color: #30271F !important;
 }
-.hero-copy .eyebrow, .hero-ticker, .hero-ticker b {
-  color:#805923 !important;
-}
-.hero-date-lockup { border-color:rgba(64,51,39,.32) !important; }
-.hero-cta { background:#946629 !important; color:#fffdf8 !important; }
+.masthead-strip, .nav { border-color: rgba(48,39,31,.22) !important; }
+.brand span, .footer-monogram span { color: #805A2E !important; }
+.nav-links a:hover { color: #805A2E !important; }
 
-/* Headings, body copy, captions and small section labels on light surfaces */
-.story-grid h2, .day-heading h2, .contact-heading h2,
-.memory-heading h2, .upload-heading h2, .programme-title,
-.event-main h3, .event-venue, .programme-item h3,
-.signature { color:#403327 !important; }
-.story-copy, .story-side-note, .day-heading>p, .event-location,
-.programme-item p, .local-note, .memory-heading p,
-.upload-heading p, .contact-heading p, .programme-detail,
-.programme-footnote { color:#62513F !important; }
-.section-index, .eyebrow, .event-number, .event-main .eyebrow,
-.event-kicker-mark, .programme-head, .programme-time,
-.programme-overline, .programme-tag, .map-button,
-.photo-feature-heading, .wall-heading, .shared-gallery-heading,
-.form-topline, .rsvp-contact-role, .upload-overline {
-  color:#805923 !important;
+/* Hero and section headings */
+.hero-copy .eyebrow, .section-index, .story-side-note,
+.photo-feature-heading, .story-copy, .day-heading > p,
+.event-location, .programme-item p, .contact-heading > p,
+.memory-heading > p, .upload-heading > p, .local-note,
+.gallery-upload-status, .empty-wall, .guest-message p {
+  color: #625548 !important;
 }
-.event-time-block strong, .event-time-block>span,
-.event-time-block small { color:#403327 !important; }
-.event-time-block strong span, .event-time-flourish { color:#946629 !important; }
-
-/* Countdown: dark lettering against champagne */
-.countdown-section, .countdown-section * { text-shadow:none; }
-.countdown-label, .countdown-main h2, .countdown strong,
-.countdown span, .countdown-kicker, .countdown-foot {
-  color:#403327 !important;
+.hero h1, .story-grid h2, .day-heading h2, .contact-heading h2,
+.memory-heading h2, .upload-heading h2, .event-main h3,
+.countdown-main h2, .programme-item h3 {
+  color: #30271F !important;
 }
-.countdown-main h2 em, .countdown-flourish { color:#805923 !important; }
+.hero h1 em, .story-grid h2 em, .day-heading h2 em,
+.contact-heading h2 em, .memory-heading h2 em, .upload-heading h2 em,
+.signature span, .event-time-block strong span {
+  color: #805A2E !important;
+}
+.hero-description { color: #51463B !important; }
+.hero-date-lockup { color: #30271F !important; }
+.date-number, .date-detail b { color: #805A2E !important; }
+.hero-cta, .primary-button, .share-button {
+  background: #E8D4AD !important;
+  color: #30271F !important;
+  border-color: #9A7445 !important;
+}
 
-/* RSVP, guest book and upload form text */
-.rsvp-intro h2, .rsvp-intro>p:not(.eyebrow),
+/* Champagne countdown and readable labels */
+.countdown-section, .rsvp-section {
+  background: #F0E2C9 !important;
+  color: #30271F !important;
+}
+.countdown-label, .countdown span, .countdown strong,
+.countdown-main h2, .countdown-main h2 em,
+.rsvp-intro h2, .rsvp-intro h2 em,
 .rsvp-intro .eyebrow, .rsvp-intro .section-index,
-.rsvp-deadline { color:#403327 !important; }
+.rsvp-intro > p:not(.eyebrow), .rsvp-deadline {
+  color: #30271F !important;
+}
+.countdown div, .countdown-label { border-color: rgba(48,39,31,.28) !important; }
+
+/* Event, programme and contact details */
+.event-number, .event-main .eyebrow, .event-time-block > span,
+.event-time-block small, .programme-time, .programme-head,
+.rsvp-contact-role, .wall-heading, .shared-gallery-heading,
+.form-topline, .form-foot {
+  color: #805A2E !important;
+}
+.event-time-block strong { color: #30271F !important; }
+.map-button { color: #805A2E !important; border-color: #805A2E !important; }
+.event-list, .event-card, .event-time-block, .programme-head,
+.programme-item, .photo-feature-heading { border-color: rgba(48,39,31,.22) !important; }
+
+/* Forms: clear labels, typed text and placeholders */
 .rsvp-form, .guestbook-form, .rsvp-contact-card,
-.rsvp-form label, .guestbook-form label,
-.rsvp-form input, .rsvp-form select,
-.guestbook-form input, .guestbook-form textarea {
-  color:#403327 !important;
+.guest-message, .upload-preview figure, .shared-gallery figure {
+  background: #FFFFFF !important;
+  color: #30271F !important;
 }
+.rsvp-form label, .guestbook-form label { color: #51463B !important; }
+.rsvp-form input, .rsvp-form select, .guestbook-form input,
+.guestbook-form textarea { color: #30271F !important; border-color: #B49A73 !important; }
 .rsvp-form input::placeholder, .guestbook-form input::placeholder,
-.guestbook-form textarea::placeholder { color:#75634F !important; opacity:1; }
-.rsvp-form .primary-button, .rsvp-call-button, .rsvp-whatsapp-button {
-  color:#fffdf8 !important;
+.guestbook-form textarea::placeholder { color: #75685A !important; opacity: 1 !important; }
+.rsvp-consent { color: #51463B !important; }
+.form-foot { color: #625548 !important; }
+
+/* Replace dark feature panels with light surfaces */
+.livestream-section, .closing, footer {
+  background: #F3E6CE !important;
+  color: #30271F !important;
 }
-.upload-drop strong, .upload-drop small, .upload-browse,
-.guest-message, .shared-gallery figure, .shared-gallery figcaption {
-  color:#403327 !important;
+.live-copy h2, .live-copy h2 em, .live-copy .eyebrow,
+.live-copy .section-index, .live-copy > p:not(.eyebrow),
+.live-status, .closing h2, .closing h2 em, .closing > p,
+.closing-topline, footer p, .admin-entry, .footer-monogram {
+  color: #30271F !important;
+}
+.live-copy h2 em, .closing h2 em { color: #805A2E !important; }
+.livestream-frame { background: #E7D8BD !important; border-color: #B49A73 !important; }
+.stream-placeholder { background: radial-gradient(circle at center,#F8EFDF,#E7D8BD) !important; }
+.stream-placeholder strong, .stream-placeholder p { color: #30271F !important; }
+.stream-placeholder small, .stream-play { color: #805A2E !important; border-color: #805A2E !important; }
+.celebrate-button { color: #30271F !important; border-color: #805A2E !important; }
+footer { border-top: 1px solid rgba(48,39,31,.18) !important; }
+
+/* Invitation cover: light card, dark readable type */
+.invitation-gate { background: #E8D4AD !important; }
+.gate-card {
+  background: #FFF9EF !important;
+  color: #30271F !important;
+  border: 1px solid #B49A73 !important;
+}
+.gate-topline, .gate-bottom, .gate-kicker,
+.gate-card h2, .gate-copy, .opening-whisper {
+  color: #30271F !important;
+}
+.gate-kicker { color: #805A2E !important; }
+
+/* Upload area and interactive controls */
+.upload-drop { background: #FFFFFF !important; border-color: #9A7445 !important; color: #30271F !important; }
+.upload-drop strong, .upload-drop small { color: #51463B !important; }
+.upload-icon { color: #805A2E !important; }
+.upload-photos-button, .rsvp-whatsapp-button {
+  background: #30271F !important; color: #FFFFFF !important;
+}
+.rsvp-call-button { background: #E8D4AD !important; color: #30271F !important; }
+
+/* Soundtrack player: crisp contrast and legible controls */
+#musicPlayer.music-player, .music-player {
+  background: #FFFFFF !important;
+  color: #30271F !important;
+  border: 1px solid #9A7445 !important;
+  box-shadow: 0 8px 26px rgba(48,39,31,.18) !important;
+}
+.music-eyebrow, .music-track-copy small { color: #625548 !important; }
+.music-track-copy strong { color: #30271F !important; }
+.music-control {
+  background: #F3E6CE !important;
+  color: #30271F !important;
+  border-color: #B49A73 !important;
+}
+.music-control:hover, .music-control.is-active, .music-play,
+.music-player .music-note {
+  background: #E8D4AD !important;
+  color: #30271F !important;
+  border-color: #9A7445 !important;
 }
 
-/* Keep intentionally dark feature panels readable with light lettering */
-.memory-booth, .couple-films-section, .event-card-party {
-  color:#FFF9EF !important;
-}
-.memory-booth *, .couple-films-section * { 
-  color:inherit;
-}
-.memory-booth .booth-topline, .memory-booth .booth-foot,
-.couple-films-section .section-index, .films-heading .eyebrow,
-.films-heading h2, .films-heading>p {
-  color:#F2E3C7 !important;
-}
-.event-card-party .event-main h3,
-.event-card-party .event-venue,
-.event-card-party .event-time-block strong { color:#FFF9EF !important; }
-.event-card-party .event-location,
-.event-card-party .event-time-block small,
-.event-card-party .event-time-block>span { color:#EAD9BE !important; }
-
-/* Livestream and closing areas use dark text on the bright palette */
-.livestream-section, .live-copy h2, .live-copy>p:not(.eyebrow),
-.live-copy .eyebrow, .live-copy .section-index, .live-status,
-.closing, .closing h2, .closing-topline, .closing p, footer, footer p {
-  color:#403327 !important;
-}
-.live-copy h2 em, .closing h2 em { color:#946629 !important; }
-.stream-placeholder, .stream-placeholder strong,
-.stream-placeholder p, .stream-placeholder small { color:#403327 !important; }
-footer a, footer .fastnet-credit, footer .fastnet-credit a {
-  color:#805923 !important;
-}
-
-/* Small-screen navigation remains legible */
-@media (max-width:760px) {
-  .nav-links, .nav-links.is-open { background:#FFF9EF !important; }
-  .nav-links a { color:#403327 !important; }
-}
-
-
-/* SEE YOU THERE — preserve the original photograph without champagne blending */
-.closing {
-  position: relative;
-  isolation: isolate;
-  background-color: #EAD8B5 !important;
-  background-image: url("images/dan-violet-04.webp") !important;
-  background-position: center 43% !important;
-  background-size: cover !important;
-  background-repeat: no-repeat !important;
-  background-blend-mode: normal !important;
-  color: #FFF9EF !important;
-}
-.closing::before,
-.closing::after {
-  display: none !important;
-  content: none !important;
-  background: none !important;
-  opacity: 0 !important;
-}
-/* Keep the photo untouched; use subtle text shadow for legibility instead */
-.closing .closing-topline,
-.closing h2,
-.closing p {
-  color: #FFF9EF !important;
-  text-shadow: 0 2px 12px rgba(0,0,0,.58);
-}
-.closing h2 em { color: #F0D49D !important; }
-.closing .closing-topline {
-  border-color: rgba(255,249,239,.55) !important;
-}
-.closing .share-button,
-.closing .celebrate-button {
-  color: #3F3022 !important;
-  background: #EAD8B5 !important;
-  border-color: #EAD8B5 !important;
-  text-shadow: none !important;
+/* Slightly stronger body copy for comfortable reading */
+.story-copy, .hero-description, .live-copy > p:not(.eyebrow),
+.rsvp-intro > p:not(.eyebrow), .contact-heading > p,
+.memory-heading > p, .upload-heading > p,
+.event-location, .programme-item p, .local-note {
+  font-size: 15px !important;
+  line-height: 1.85 !important;
 }
 
 
-/* FINAL CLOSING PHOTO TREATMENT — soft champagne-gold atmosphere */
-.closing {
-  background-color: #D6B77A !important;
-  background-image:
-    linear-gradient(112deg,
-      rgba(214,183,122,.25) 0%,
-      rgba(255,249,239,.07) 46%,
-      rgba(184,149,91,.22) 100%),
-    linear-gradient(to bottom,
-      rgba(64,51,39,.08) 0%,
-      rgba(64,51,39,.12) 48%,
-      rgba(64,51,39,.38) 100%),
-    url("images/dan-violet-04.webp") !important;
-  background-position: center, center, center 43% !important;
-  background-size: cover, cover, cover !important;
-  background-repeat: no-repeat !important;
-  background-blend-mode: normal !important;
-  position: relative;
-  isolation: isolate;
+/* FINAL MOBILE READABILITY FIX — films section + FASTNET footer */
+.couple-films-section {
+  background: #FFF9EF !important;
+  color: #30271F !important;
 }
-.closing::before,
-.closing::after {
-  display: none !important;
-  content: none !important;
+.couple-films-section .section-index,
+.couple-films-section .films-heading .eyebrow,
+.couple-films-section .films-reel-top,
+.couple-films-section .films-reel-bottom {
+  color: #805A2E !important;
 }
-.closing .closing-topline,
-.closing h2,
-.closing p {
-  color: #FFF9EF !important;
-  text-shadow: 0 2px 13px rgba(45,34,23,.62) !important;
+.couple-films-section .films-heading h2 {
+  color: #30271F !important;
 }
-.closing h2 em {
-  color: #F3D9A7 !important;
+.couple-films-section .films-heading h2 em {
+  color: #805A2E !important;
 }
-.closing .closing-topline {
-  border-color: rgba(255,249,239,.62) !important;
+.couple-films-section .films-heading > p {
+  color: #51463B !important;
+  opacity: 1 !important;
+  font-size: 16px !important;
+  line-height: 1.9 !important;
 }
-.closing .share-button,
-.closing .celebrate-button {
-  color: #493A2B !important;
-  background: #EAD8B5 !important;
-  border-color: #D6B77A !important;
-  box-shadow: 0 8px 24px rgba(48,36,23,.18);
+.couple-films-section .films-reel-top,
+.couple-films-section .films-reel-bottom {
+  border-color: rgba(48,39,31,.25) !important;
 }
-.closing .share-button:hover,
-.closing .celebrate-button:hover {
-  color: #493A2B !important;
-  background: #F5E8CF !important;
+.couple-films-section .video-empty {
+  background: #F0E2C9 !important;
+  color: #51463B !important;
 }
 
-/* FOOTER TYPOGRAPHY — replace white lettering with champagne gold */
-footer,
-footer .footer-monogram,
-footer .fastnet-promise,
-footer .fastnet-promise em,
-footer p,
-footer .admin-entry {
-  color: #D8BF8C !important;
-}
-footer .footer-monogram span {
-  color: #D8BF8C !important;
-}
-
-/* Improve readability of the slideshow caption over bright photographs */
-.slideshow .slide-count {
-  left: 30px;
-  bottom: 20px;
-  z-index: 5;
-  display: inline-flex;
-  align-items: center;
-  min-height: 34px;
-  padding: 0 14px;
-  color: #FFFDF8 !important;
-  background: rgba(43, 34, 25, .88);
-  border: 1px solid rgba(232, 216, 188, .72);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .14em;
-  line-height: 1.3;
-  text-shadow: 0 1px 2px rgba(0,0,0,.5);
-  box-shadow: 0 3px 14px rgba(0,0,0,.2);
-}
-.slideshow .dots { bottom: 64px; }
-.slideshow .dot {
-  background: #FFFDF8;
-  border: 1px solid rgba(43, 34, 25, .7);
-  box-shadow: 0 1px 5px rgba(0,0,0,.45);
-}
-.slideshow .dot.active {
-  background: #D7B875;
-  border-color: #FFFDF8;
-}
-@media (max-width: 700px) {
-  .slideshow .slide-count { left: 16px; bottom: 16px; min-height: 32px; padding: 0 11px; font-size: 9px; }
-  .slideshow .dots { left: 16px; bottom: 58px; }
-}
-
-
-/* DAN + VIOLET FOOTER — high-contrast champagne typography */
+/* Footer promotional copy: dark lettering on bright champagne */
 footer {
-  background: #EAD8B5 !important;
-  color: #49331F !important;
+  background: #F3E6CE !important;
+  color: #30271F !important;
 }
-footer .admin-entry {
-  color: #76501F !important;
-  font-size: 11px !important;
-  font-weight: 700 !important;
+footer .fastnet-promo {
+  border-top-color: rgba(48,39,31,.22) !important;
+}
+footer .fastnet-kicker {
+  color: #625548 !important;
   opacity: 1 !important;
-  text-shadow: none !important;
-}
-footer .footer-monogram {
-  color: #76501F !important;
-  font-weight: 700 !important;
-  text-shadow: none !important;
-}
-footer .footer-monogram span {
-  color: #A87325 !important;
-}
-footer > p,
-footer .fastnet-kicker,
-footer .fastnet-credit,
-footer .fastnet-promo > p {
-  color: #594027 !important;
-  opacity: 1 !important;
-  text-shadow: none !important;
 }
 footer .fastnet-promise {
-  color: #49301B !important;
-  text-shadow: none !important;
+  color: #30271F !important;
+  opacity: 1 !important;
 }
 footer .fastnet-promise em {
-  color: #754516 !important;
-  text-shadow: none !important;
+  color: #805A2E !important;
+  opacity: 1 !important;
 }
-footer .fastnet-cta {
-  color: #FFF9EF !important;
-  background: #76501F !important;
-  border-color: #76501F !important;
-}
-footer .fastnet-cta span,
-footer .fastnet-cta b {
-  color: #FFF9EF !important;
+footer .fastnet-credit {
+  color: #625548 !important;
+  opacity: 1 !important;
 }
 footer .fastnet-credit a {
-  color: #754516 !important;
-  font-weight: 800 !important;
-  text-decoration: underline !important;
-  text-underline-offset: 3px;
+  color: #805A2E !important;
 }
-footer a:hover {
-  color: #382313 !important;
+footer .admin-entry,
+footer > p {
+  color: #51463B !important;
 }
-@media (max-width: 760px) {
-  footer .admin-entry,
-  footer > p,
+footer .footer-monogram {
+  color: #30271F !important;
+}
+footer .footer-monogram span {
+  color: #805A2E !important;
+}
+
+/* Mobile-specific safeguard against inherited pale/transparent text */
+@media (max-width: 700px) {
+  .couple-films-section .films-heading > p {
+    color: #51463B !important;
+    opacity: 1 !important;
+  }
   footer .fastnet-kicker,
-  footer .fastnet-credit {
-    font-size: 11px !important;
-    line-height: 1.7 !important;
-  }
-  footer .fastnet-promise {
-    font-size: clamp(27px, 8vw, 38px) !important;
-    line-height: 1.2 !important;
-  }
-  footer .footer-monogram {
-    font-size: clamp(42px, 12vw, 58px) !important;
-  }
-}
-
-
-/* CINEMATIC LANDING PHOTO FINISH — richer imagery and soft moving light */
-.hero-visual {
-  height: 565px;
-  max-width: 710px;
-}
-.hero-photo-mat {
-  box-shadow: 0 30px 75px rgba(80, 52, 19, .22), 0 0 0 1px rgba(184,149,91,.12);
-}
-.hero-photo-mat .hero-bg-slide {
-  filter: saturate(.94) sepia(.035) contrast(1.06) brightness(1.025) !important;
-  object-position: center 36%;
-  transition: opacity 1.8s ease, transform 7.5s cubic-bezier(.2,.65,.25,1);
-}
-.hero-photo-mat:after {
-  background:
-    linear-gradient(180deg, rgba(37,26,15,.02) 38%, rgba(37,26,15,.12) 72%, rgba(37,26,15,.38) 100%),
-    radial-gradient(ellipse at 50% 42%, transparent 48%, rgba(53,36,18,.16) 100%) !important;
-}
-.hero-light-orb {
-  position:absolute;
-  z-index:3;
-  display:block;
-  width:clamp(42px,7vw,88px);
-  aspect-ratio:1;
-  border-radius:50%;
-  pointer-events:none;
-  background:radial-gradient(circle, rgba(255,248,222,.92) 0%, rgba(247,213,151,.42) 24%, rgba(224,178,99,.12) 52%, transparent 72%);
-  filter:blur(2px);
-  mix-blend-mode:screen;
-  animation:hero-orb-float 8s ease-in-out infinite;
-}
-.hero-light-orb.orb-one {top:18%;left:12%;animation-delay:-1s}
-.hero-light-orb.orb-two {top:48%;right:9%;width:clamp(30px,5vw,64px);animation-delay:-4.5s}
-.hero-light-orb.orb-three {bottom:18%;left:48%;width:clamp(24px,4vw,52px);animation-delay:-6s}
-@keyframes hero-orb-float {
-  0%,100% {opacity:.18;transform:translate3d(0,0,0) scale(.82)}
-  50% {opacity:.72;transform:translate3d(8px,-18px,0) scale(1.18)}
-}
-.hero-photo-mat .floating-monogram {
-  text-shadow:0 2px 18px rgba(48,30,10,.42), 0 0 24px rgba(255,226,173,.35);
-  opacity:.56;
-}
-.hero-photo-mat .monogram-d-two,
-.hero-photo-mat .monogram-v-two {opacity:.42}
-@media (max-width:700px) {
-  .hero-layout {gap:22px;padding-top:34px}
-  .hero-visual {
-    width:100%;
-    height:clamp(470px, 128vw, 560px);
-    margin:8px 0 0;
-    padding:8px 8px 18px 0;
-  }
-  .hero-photo-mat {
-    border-radius:42% 42% 5px 5px;
-    padding:7px;
-    box-shadow:0 22px 52px rgba(80,52,19,.22);
-  }
-  .hero-photo-mat:before,
-  .hero-photo-mat:after {inset:7px;border-radius:42% 42% 2px 2px}
-  .hero-photo-mat .hero-bg-slide {
-    inset:7px;
-    width:calc(100% - 14px);
-    height:calc(100% - 14px);
-    border-radius:42% 42% 2px 2px;
-    object-position:center 34%;
-    filter:saturate(1) sepia(.025) contrast(1.07) brightness(1.035) !important;
-  }
-  .hero-image-caption {
-    left:9px;right:9px;bottom:16px;
-    padding:14px 12px;
-    font-size:8px;
-    background:linear-gradient(90deg,rgba(48,34,21,.86),rgba(48,34,21,.35));
-  }
-  .hero-photo-mat .floating-monogram {opacity:.5}
-  .hero-light-orb {width:58px}
-}
-@media (max-width:380px) {
-  .hero-visual {height:460px;width:100%}
-}
-@media (prefers-reduced-motion:reduce) {
-  .hero-light-orb {animation:none!important;opacity:.3}
-}
-
-
-/* MOBILE PHOTO VISIBILITY — show the complete photograph instead of cropping it */
-@media (max-width: 700px) {
-  .slideshow {
-    height: min(118vw, 560px);
-    min-height: 390px;
-    background: #30271f;
-  }
-  .slideshow .slide {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 12px 8px 76px;
-    box-sizing: border-box;
-    background: #30271f;
-  }
-  .slideshow .slide img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
-    object-position: center;
-    filter: none;
-  }
-  .slideshow .slide:after {
-    content: none !important;
-    display: none !important;
-  }
-}
-@media (max-width: 380px) {
-  .slideshow {
-    height: 390px;
-    min-height: 390px;
-  }
-}
-
-
-/* MOBILE HERO PHOTO — bring Dan & Violet forward without sacrificing text clarity */
-@media (max-width: 700px) {
-  .hero-photo-mat {
-    background: #5b5148 !important;
-    isolation: isolate;
-  }
-  .hero-photo-mat .hero-bg-slide,
-  .hero-photo-mat .hero-bg-slide.is-active {
-    opacity: 1;
-    filter: saturate(1.16) contrast(1.18) brightness(1.12) !important;
-    mix-blend-mode: normal !important;
-  }
-  .hero-photo-mat .hero-bg-slide:not(.is-active) {
-    opacity: 0 !important;
-  }
-  .hero-photo-mat:after {
-    background: linear-gradient(
-      180deg,
-      rgba(37,26,15,.00) 45%,
-      rgba(37,26,15,.07) 78%,
-      rgba(37,26,15,.18) 100%
-    ) !important;
-  }
-  .hero-photo-mat:before {
-    border-color: rgba(255,250,239,.82);
-  }
-  .hero-photo-mat .floating-monogram {
-    opacity: .24 !important;
-  }
-  .hero-photo-mat .hero-glitter {
-    opacity: .45;
+  footer .fastnet-promise,
+  footer .fastnet-promise em,
+  footer .fastnet-credit,
+  footer .fastnet-credit a {
+    opacity: 1 !important;
+    text-shadow: none !important;
   }
 }
