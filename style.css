@@ -2733,3 +2733,41 @@ footer .footer-monogram span {
 @media(prefers-reduced-motion:reduce){
   :is(.hero-cta,.primary-button,.rsvp-call-button,.rsvp-whatsapp-button,.upload-photos-button,.share-button,.celebrate-button,.fastnet-cta){transition:none !important;}
 }
+
+
+/* LUXURY NAVIGATION COLOUR UPDATE: clearer hamburger and rich dropdown */
+@media (max-width: 700px) {
+  .nav-menu-toggle {
+    background: #542638 !important;
+    border: 2px solid #C9A66B !important;
+    border-radius: 5px !important;
+    box-shadow: 0 3px 12px rgba(48, 23, 33, .24) !important;
+  }
+  .nav-menu-toggle span {
+    background: #FFF4D9 !important;
+    height: 3px !important;
+    width: 23px !important;
+    border-radius: 3px !important;
+  }
+  .nav-links.is-open {
+    background: #542638 !important;
+    border: 1px solid #C9A66B !important;
+    border-top: 3px solid #D9B879 !important;
+    border-radius: 0 0 8px 8px !important;
+    box-shadow: 0 16px 34px rgba(30, 12, 20, .38) !important;
+  }
+  .nav-links.is-open a,
+  .nav-links.is-open a:last-child {
+    color: #FFF4E4 !important;
+    background: transparent !important;
+    border-bottom: 1px solid rgba(225, 193, 139, .30) !important;
+    font-weight: 600 !important;
+  }
+  .nav-links.is-open a:hover,
+  .nav-links.is-open a:focus-visible,
+  .nav-links.is-open a:active {
+    color: #542638 !important;
+    background: #E5C995 !important;
+    border-radius: 4px;
+  }
+}
